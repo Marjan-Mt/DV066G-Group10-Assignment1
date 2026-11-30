@@ -1,0 +1,1 @@
+Whenever I type something the auto correct always corrects in english even though I have set the language to swedish
