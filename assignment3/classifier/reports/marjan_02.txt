@@ -1,0 +1,1 @@
+I selected the feature/login branch, but the AI assistant used changes from main in the handoff summary.
