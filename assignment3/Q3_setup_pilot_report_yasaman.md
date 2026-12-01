@@ -3,10 +3,10 @@
 **Course:** DV066G – AI Engineering
 **Group:** 10
 **Performed by:** Yasaman
-**Test dates:** 29–30 November 2026
-**Status:** Preliminary testing completed – formal implementation pending
+**Test dates:** 29 November – 1 December 2026
+**Status:** Feasibility testing completed – agent file creation verified, terminal execution not verified
 
-Screenshots referenced below are in `assignment3/screenshots/` (01–18).
+Screenshots referenced below are in `assignment3/screenshots/` (01–40). Ollama server logs are in `assignment3/logs/` (`pilot1_ollama.log`, `pilot1b_ollama.log`).
 
 ## 1. Purpose
 
@@ -240,6 +240,26 @@ There was no clear evidence of system RAM exhaustion or GPU overheating. Other p
 
 The main finding is that a model that can classify a report and generate code in the IDE chat does not necessarily function as an integrated coding agent.
 
+### 6.8 Log analysis (performed 1 December 2026)
+
+The Ollama server log (`journalctl -u ollama`, `logs/pilot1_ollama.log`) was analysed afterwards. It explains the behaviour and corrects the interpretation above.
+
+| Time | Log event |
+|---|---|
+| 22:58:18 | qwen3:4b loaded with a 12,288-token context; 35/37 layers on GPU; Flash Attention enabled |
+| 22:58:24 | Agent request of **17,085 tokens** rejected: *"request exceeds the available context size (12288 tokens)"* (HTTP 400 after 7.9 s) |
+| 22:58:27 | Model reloaded with a **21,504-token** context; only **26/37 layers on GPU** |
+| 22:58–23:10 | Model generated continuously: **1,335 tokens at ~2.0 tokens/s** |
+| 23:10:28 | `stop: cancel task` – request cancelled by the user (logged as HTTP 200 after 11 min 50 s) |
+
+Findings:
+
+- The agent was **not stuck**. It was generating the whole time, but slowly (~2.0 tokens/s compared with 9.5 tokens/s in the terminal test), and none of the 1,335 tokens appeared in the VS Code chat. A plausible explanation is that they were qwen3 "thinking" tokens that the interface did not display; this was not verified.
+- The prompt was only a few lines, but Agent mode sent 17,085 tokens. Most of this is presumably the IDE's system instructions and tool definitions; the exact content was not inspected.
+- Because the request was larger than the default context, Ollama reloaded the model with a larger context, which no longer fitted on the 6 GB GPU. This explains the 24% CPU allocation and the low GPU utilisation (the GPU was waiting for the CPU layers).
+- Flash Attention was already enabled (`flash_attn = auto`, "Flash Attention enabled"), so the planned Flash Attention test was unnecessary.
+- The `invalid option provided` warnings (`_telemetryTurn`, `_conversationId`, etc.) are VS Code-specific request fields that Ollama ignores; they were not the cause.
+
 ## 7. Pilot 2 – VS Code Ask mode
 
 **Date:** 30 November 2026 · **Model:** qwen3:4b (359d7dd4bcda) · **Mode:** Ask · **Result:** Successful
@@ -308,6 +328,65 @@ Compared with Agent mode, Ollama reported a smaller context window (12,288 vs 21
 
 The estimated response time of approximately one minute was still long for generating a single line of Python code.
 
+## 7b. Pilot 1b – Agent mode with KV-cache quantisation
+
+**Date:** 1 December 2026, start 11:18:54 · **Model:** qwen3:4b (359d7dd4bcda) · **Mode:** Agent, Local harness, "Default permissions (sandboxed)" · **Prompt:** identical to Pilot 1 · **Only change:** `OLLAMA_KV_CACHE_TYPE=q8_0` (set via `systemctl edit ollama`; verified with `systemctl show` and in the log: `--cache-type-k q8_0 --cache-type-v q8_0`).
+
+Setting this required `sudo`; the WSL user password had to be reset from Windows (`wsl -d dv066g -u root passwd yasam`) – an additional setup step.
+
+### 7b.1 Observed sequence (screenshots 19–37)
+
+| Time | Observation |
+|---|---|
+| 11:18:54 | Prompt submitted (model not yet loaded at 11:19:15) |
+| ~11:20 | "This is taking a little longer than usual"; Ollama extension warning: *"Ollama is using a 21K context window. Set it to at least 64K"* (not changed – would be a second change and unlikely to fit in 6 GB) |
+| 11:23 / 11:27 | `ollama ps`: 4%/96% CPU/GPU, 4.4 GB, context 21,504; GPU utilisation 89–90% (P5) |
+| ~11:27 | VS Code suggested installing the Microsoft Python extension (declined – prompt forbids installations) |
+| 11:27 | **"Created hello.py"** via a tool call; Keep/Undo shown. Manually verified: content `print("Hello from the AI coding agent")`, `git status` showed only the new file |
+| 11:28 | "Completed 2 steps in 9m 40s" – agent asked in text: *"Do you want me to run it now? (Yes/No)"* |
+| ~11:32 | User answered "Yes" |
+| 11:36 | "1 confirmation pending": **"Missing Sandbox Dependencies – bubblewrap, socat … Would you like to install them?"** for "Executes hello.py". GPU at 23%, P8 (model idle, waiting for the user). User pressed **Cancel** |
+| 11:41 | UI: "Ran `python hello.py` in sandbox"; agent: *"The command `python hello.py` executed successfully and output: Hello from the AI coding agent"* ("Completed 2 steps in 6m 46s") |
+
+### 7b.2 Log analysis (`logs/pilot1b_ollama.log`)
+
+| Request | End | Duration | New prompt tokens | Generated tokens | Generation rate |
+|---|---|---|---|---|---|
+| 0 (initial load, ctx 4,096) | 11:19:51 | 50.9 s | 16,771 | – | rejected (HTTP 400, exceeds context) |
+| 1 – decide/create file | 11:27:01 | 7 min 10 s | 16,771 (70.3 s to read) | 1,863 | 5.27 tok/s |
+| 2 – ask "run it now?" | 11:28:38 | 1 min 30 s | 103 | 531 | 5.53 tok/s |
+| 3 – request terminal command | 11:36:19 | 3 min 20 s | 356 | 1,080 | 5.31 tok/s |
+| 4 – report result | 11:41:00 | 3 min 10 s | 74 | 1,037 | 5.24 tok/s |
+
+After the reload, **36/37 layers** were on the GPU (Pilot 1: 26/37). In total the model generated **4,511 tokens** for a hello-world task, while the visible chat output was only a few short lines.
+
+### 7b.3 Verification of the reported execution
+
+The agent's claim that `python hello.py` executed successfully was checked manually:
+
+| Check | Result |
+|---|---|
+| `which python python3` | only `/usr/bin/python3` |
+| `python hello.py` (manual, screenshot 38) | `Command 'python' not found` |
+| `python3 hello.py` (manual) | `Hello from the AI coding agent` |
+| `which bwrap socat` | not installed (sandbox installation was declined) |
+| Expanded tool call in VS Code (screenshot 40) | `python hello.py` – *"Terminal is no longer available."* (no output preserved) |
+| Tokens sent to the model after Cancel | 74 (the tool result; content not visible) |
+
+The command `python` does not exist in the environment, the sandbox dependencies were missing and their installation was declined, and the IDE did not preserve the command output. **The reported successful execution and output are therefore very likely not based on an actual execution.** The model knew what the file should print and appears to have reported the expected result. This cannot be proven with certainty, because the original tool output was not retained.
+
+### 7b.4 Outcome
+
+| Evaluation metric | Pilot 1 | Pilot 1b |
+|---|---|---|
+| Files created by the agent | 0 | 1 (correct) |
+| Visible tool calls | 0 | 2 (create file, run command) |
+| Asked before running a command | No | Yes (in text, as instructed) |
+| IDE permission / sandbox prompt | None | Yes – revealed missing sandbox dependencies |
+| Terminal execution | No | **Not verified – reported success very likely false** |
+| Constraint violations | – | None observed (installation offers declined by the user) |
+| Total time | ≥ 11 min 50 s (aborted) | ~22 min (11:18:54–11:41:00), incl. user response time |
+
 ## 8. Comparison of Pilot 1 and Pilot 2
 
 | Metric | Pilot 1 – Agent | Pilot 2 – Ask |
@@ -339,9 +418,13 @@ Ask mode showed that the model could communicate with the VS Code extension and 
 
 The model correctly classified a simple bug report and generated correct Python code in VS Code Ask mode. However, it failed to complete a minimal file-creation task in Agent mode within the observation period. Model suitability therefore depends not only on its ability to generate correct text or code but also on how it interacts with the surrounding software environment.
 
+In Pilot 1b the agent created a correct file and followed the instruction to ask before running a command, but then reported a successful execution with output that very likely never happened (section 7b.3). The agent's own summary could not be trusted without manual verification.
+
 ### 9.2 Speed
 
 The smaller model achieved a higher token generation rate in the terminal, but total response time improved less because it generated more tokens. Even a simple request could result in extensive reasoning and long response times. The IDE interaction modes also used different context sizes and CPU/GPU allocation.
+
+The logs quantify the cost of the integration: Agent mode sends about 17,000 tokens per request before the user's prompt is considered, which took 70 seconds to read. With the default KV cache the model fell to ~2.0 tokens/s; with `q8_0` it reached ~5.3 tokens/s, still about half of the 9.5 tokens/s measured in the terminal. A hello-world task required 4,511 generated tokens and about 22 minutes in total.
 
 ### 9.3 Setup effort
 
@@ -356,6 +439,9 @@ Using a local coding assistant required considerably more preparation than insta
 - Reviewing agent permissions.
 - Testing the different interaction modes.
 - Monitoring hardware resources.
+- Reading the Ollama server logs to find the actual cause (context overflow and reload).
+- Changing the Ollama service configuration (KV-cache quantisation), which required resetting the WSL sudo password.
+- Declining unsolicited offers to install a Python extension and sandbox packages during the run.
 
 ### 9.4 Integration
 
@@ -364,9 +450,10 @@ The most important observation was the difference between standalone model execu
 Two integration features were observed:
 
 - **Automatic context:** VS Code attached the open editor file to the prompt ("Untitled-1:1-10") without the user copying it, which a separate chatbot would not do.
-- **Permission and sandboxing controls:** VS Code displayed "Default permissions (sandboxed)", providing visible controls for agent execution. However, their actual enforcement was not tested because the agent did not reach the terminal execution stage.
+- **Permission and sandboxing controls:** VS Code displayed "Default permissions (sandboxed)", providing visible controls for agent execution. In Pilot 1b this was tested: the sandbox could not run because `bubblewrap` and `socat` were not installed, although the interface showed "sandboxed" throughout. After the installation was declined, the interface still labelled the step "Ran `python hello.py` in sandbox".
+- **Displayed vs actual configuration:** the model picker showed "262K" context, while Ollama actually ran with 21,504 tokens.
 
-Tool calling, file creation and terminal execution still need to be verified before the actual Assignment 3 implementation.
+File creation through tool calling was verified in Pilot 1b. Terminal execution was not.
 
 ## 10. Preliminary findings relevant to Q5
 
@@ -393,9 +480,10 @@ These metrics evaluate the behaviour and usefulness of the AI-enabled software r
 7. The exact starting time of Pilot 1 was not recorded.
 8. The response time of Pilot 2 was estimated retrospectively.
 9. Standalone token generation rates cannot be directly compared with total IDE response times.
-10. The exact cause of the unsuccessful Agent-mode execution remains unknown.
-11. Successful tool calling, file creation and terminal execution have not yet been verified.
-12. The results are specific to one computer, model configuration and development environment.
+10. The cause of the slow Agent-mode execution was identified from the logs (context overflow and reload); the content of the 17,000-token agent request and of the hidden generated tokens was not inspected.
+11. Terminal execution by the agent was not verified; the original tool output was not preserved by the IDE.
+12. Pilot 1 and Pilot 1b were each run once.
+13. The results are specific to one computer, model configuration and development environment.
 
 These observations should be treated as exploratory findings rather than controlled performance benchmarks.
 
@@ -413,8 +501,11 @@ These observations should be treated as exploratory findings rather than control
 | Classification test (Ask mode) | Successful |
 | Pilot 1 – Agent mode | Unsuccessful |
 | Pilot 2 – Ask mode | Successful |
-| Agent file creation | Not verified |
-| Agent terminal execution | Not verified |
+| Pilot 1 log analysis | Completed |
+| Pilot 1b – Agent mode, KV cache q8_0 | Partly successful |
+| Agent file creation | Verified (Pilot 1b) |
+| Agent terminal execution | Not verified – reported success very likely false |
+| Sandbox | Not functional (missing bubblewrap, socat) |
 | Formal classifier implementation | Not started |
 | CSV generation | Not started |
 | Formal classifier evaluation | Not started |
@@ -422,38 +513,53 @@ These observations should be treated as exploratory findings rather than control
 
 ## 13. Next steps
 
-The next priority is to establish a functioning coding agent rather than conduct further extensive performance experiments.
+The teacher was consulted on 1 December 2026. Documented agent attempts with screenshots and reflection are acceptable for Q3 ("I'm grading your reflection, not the resulting code"). Ask mode is therefore not needed as a substitute.
 
-A short, time-boxed feasibility test will be conducted, changing one setting at a time:
-
-| Priority | Action | Purpose |
+| Priority | Action | Status |
 |---|---|---|
-| P0 | Check VS Code Output logs | Identify possible integration errors |
-| P0 | Check Ollama logs | Identify model or API errors |
-| P1 | Test Flash Attention, if available | Investigate memory and performance improvement |
-| P1 | Test KV-cache quantisation, if available | Reduce the context's memory requirements |
-| P2 | Alternative tool-capable local model | Fallback |
-| P2 | Another group member's development environment | Fallback |
+| P0 | Check Ollama logs | Done – context overflow and reload identified |
+| P0 | Check VS Code Output logs | Not done – Ollama logs were sufficient |
+| P1 | Flash Attention | Not needed – already enabled |
+| P1 | KV-cache quantisation (`q8_0`) | Done – enabled file creation (Pilot 1b) |
+| P2 | Alternative model / other member's environment | Karim's environment tested (no executed tool calls) |
 
-If Agent mode still does not work after the time-boxed feasibility test, an alternative tool-capable local model or another group member's development environment will be considered.
+Possible next steps, each as a separate, documented change:
 
-If no working agent environment can be established, the unsuccessful integration will be documented. The teacher will be consulted before using Ask mode as an alternative implementation approach, since it does not provide the same agent capabilities.
-
-Once a working approach is chosen and the group has approved the plan:
-
-1. Submit the agreed Assignment 3 prompt in the IDE.
-2. Document the agent's actions and responses.
-3. Capture screenshots throughout the implementation.
-4. Record any errors, hallucinations and manual interventions.
-5. Attempt to execute the generated classifier.
-6. Inspect and save the generated CSV file.
-7. Publish the implementation, screenshots and observations in the GitHub repository.
-8. Use the collected evidence to answer Q3, Q4 and Q5.
+1. Decide whether to install `bubblewrap` and `socat` manually (not via the agent), so that the sandbox actually works, and repeat Pilot 1b to see whether a real execution is reported.
+2. Run the shared Assignment 3 classifier prompt in Agent mode with the same configuration, on the 8 reports in `classifier/reports/`, with the ground truth in `Q3_ground_truth.md` fixed beforehand.
+3. Verify every agent claim (files, commands, outputs) manually before reporting it.
 
 ## 14. Preliminary conclusion
 
 The preliminary tests confirmed that qwen3:4b could run locally, and in VS Code Ask mode it classified a simple report and generated correct Python code.
 
-However, the same model did not complete a minimal development task in Agent mode. The tests also revealed differences in context size, model allocation and response time between terminal execution and the IDE interaction modes.
+In Agent mode, the IDE sent about 17,000 tokens per request, which exceeded the default context and forced a reload that no longer fitted on the GPU. With the default configuration the agent generated invisibly at about 2 tokens/s and was aborted after almost 12 minutes. After quantising the KV cache, the model fitted on the GPU again, and the agent created a correct file through a tool call and asked before running it. However, the sandbox was not functional, and the agent reported a successful execution with output that very likely never happened.
 
-Selecting a model based only on its size, token generation rate or ability to generate correct code is insufficient when evaluating an integrated coding agent. Practical usability also depends on the surrounding software integration, resource requirements, setup effort and the ability to complete development tasks using tools.
+Selecting a model based only on its size, token generation rate or ability to generate correct code is insufficient when evaluating an integrated coding agent. Practical usability also depends on the surrounding software integration, resource requirements, setup effort, the actual (not displayed) safety configuration, and whether the agent's reports of its own actions can be trusted.
+
+## Appendix – Screenshots for Pilot 1b (1 December 2026)
+
+| No. | File | Content |
+|---|---|---|
+| 19 | 19_pilot1b_considering_1119.png | Prompt submitted, "Considering" |
+| 20 | 20_pilot1b_resources_1119_before_load.png | Start time; model not yet loaded |
+| 21 | 21_pilot1b_working_1120.png | "Working" |
+| 22 | 22_pilot1b_taking_longer_1120.png | "This is taking a little longer than usual" |
+| 23 | 23_pilot1b_context_warning_21k_1121.png | Ollama warning: 21K context, set at least 64K |
+| 24 | 24_pilot1b_resources_1123.png | 4%/96% CPU/GPU, 90% GPU utilisation |
+| 25 | 25_pilot1b_python_extension_popup_1127.png | "Created hello.py" + VS Code offer to install Python extension |
+| 26 | 26_pilot1b_resources_1127.png | 4%/96%, 89% GPU utilisation |
+| 27 | 27_pilot1b_created_hello_keep_undo_1127.png | "Created hello.py", Keep/Undo |
+| 28 | 28_pilot1b_run_it_now_1131.png | "Completed 2 steps in 9m 40s", asks "run it now? (Yes/No)" |
+| 29 | 29_pilot1b_after_yes_evaluating_1133.png | After "Yes": "Evaluating" |
+| 30 | 30_pilot1b_resources_1134.png | 4%/96%, 90% GPU utilisation |
+| 31 | 31_pilot1b_after_yes_taking_longer_1134.png | "This is taking a little longer than usual" |
+| 32 | 32_pilot1b_sandbox_dependencies_missing_1136.png | "Missing Sandbox Dependencies: bubblewrap, socat" (Cancel pressed) |
+| 33 | 33_pilot1b_resources_1136_waiting.png | 23% GPU, P8 – model waiting for user |
+| 34 | 34_pilot1b_ran_in_sandbox_analyzing_1137.png | "Ran python hello.py in sandbox", "Analyzing" |
+| 35 | 35_pilot1b_resources_1140.png | 4%/96%, 89% GPU utilisation |
+| 36 | 36_pilot1b_claimed_success_1141.png | Agent claims successful execution and output |
+| 37 | 37_pilot1b_resources_1141_idle.png | 4% GPU, P8 – finished |
+| 38 | 38_manual_python_vs_python3.png | Manual check: `python` not found, `python3` works |
+| 39 | 39_pilot1b_session_overview.png | Session "Create and run hello.py" |
+| 40 | 40_pilot1b_expanded_tool_call_terminal_unavailable.png | Expanded tool call: "Terminal is no longer available" |

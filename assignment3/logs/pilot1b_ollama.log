@@ -1,0 +1,1303 @@
+Dec 01 11:18:59 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:18:59 | 200 |  12.89ms |       127.0.0.1 | GET      "/api/version"
+Dec 01 11:18:59 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:18:59 | 200 |  42.39ms |       127.0.0.1 | GET      "/api/tags"
+Dec 01 11:18:59 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:18:59 | 200 | 160.518µs |       127.0.0.1 | GET      "/api/experimental/model-recommendations"
+Dec 01 11:18:59 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:18:59 | 200 | 119.11ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 | 128.22ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 | 139.49ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 | 146.04ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 | 150.66ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 | 165.33ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 | 37.397µs |       127.0.0.1 | GET      "/api/version"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 |   8.48ms |       127.0.0.1 | GET      "/api/tags"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 | 75.644µs |       127.0.0.1 | GET      "/api/experimental/model-recommendations"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 |   2.85ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 |   5.09ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 |   4.72ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 |   5.21ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 |    4.6ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 |   5.32ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 | 543.319µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:00 WonderWoman ollama[5302]: time=2026-12-01T11:19:00.281+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_telemetryTurn
+Dec 01 11:19:00 WonderWoman ollama[5302]: time=2026-12-01T11:19:00.281+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_enableThinking
+Dec 01 11:19:00 WonderWoman ollama[5302]: time=2026-12-01T11:19:00.281+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_conversationId
+Dec 01 11:19:00 WonderWoman ollama[5302]: time=2026-12-01T11:19:00.281+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_capturingTokenCorrelationId
+Dec 01 11:19:00 WonderWoman ollama[5302]: time=2026-12-01T11:19:00.281+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_otelTraceContext
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 |  31.36µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 | 25.832µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 | 31.638µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:00 | 200 | 46.569µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:01 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:01 | 200 | 123.261µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:01 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:01 | 200 | 71.578µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:02 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:02 | 200 | 38.159µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:02 WonderWoman ollama[5302]: time=2026-12-01T11:19:02.596+01:00 level=INFO source=server.go:107 msg="using llama-server for model" model=/usr/share/ollama/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f
+Dec 01 11:19:02 WonderWoman ollama[5302]: time=2026-12-01T11:19:02.597+01:00 level=INFO source=llama_server.go:467 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f --port 35321 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --cache-type-k q8_0 --cache-type-v q8_0 --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
+Dec 01 11:19:02 WonderWoman ollama[5302]: time=2026-12-01T11:19:02.597+01:00 level=INFO source=sched.go:658 msg="system memory" total="15.5 GiB" free="13.8 GiB" free_swap="4.0 GiB"
+Dec 01 11:19:02 WonderWoman ollama[5302]: time=2026-12-01T11:19:02.597+01:00 level=INFO source=sched.go:665 msg="gpu memory" id=0 library=CUDA available="4.5 GiB" free="5.0 GiB" minimum="457.0 MiB" overhead="0 B"
+Dec 01 11:19:02 WonderWoman ollama[5302]: time=2026-12-01T11:19:02.597+01:00 level=INFO source=llama_server.go:1098 msg="loading model via llama-server" model=/usr/share/ollama/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f
+Dec 01 11:19:02 WonderWoman ollama[5302]: time=2026-12-01T11:19:02.597+01:00 level=INFO source=llama_server.go:1351 msg="waiting for llama-server to start responding"
+Dec 01 11:19:02 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:02 | 200 |  16.09ms |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:02 WonderWoman ollama[5302]: time=2026-12-01T11:19:02.598+01:00 level=INFO source=llama_server.go:1406 msg="waiting for llama-server to become available" status="llm server not responding"
+Dec 01 11:19:02 WonderWoman ollama[5302]: srv  llama_server: initializing ...
+Dec 01 11:19:02 WonderWoman ollama[5302]: load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-icelake.so
+Dec 01 11:19:02 WonderWoman ollama[5302]: ggml_cuda_init: found 1 CUDA devices (Total VRAM: 6143 MiB):
+Dec 01 11:19:02 WonderWoman ollama[5302]:   Device 0: NVIDIA RTX A3000 Laptop GPU, compute capability 8.6, VMM: yes, VRAM: 6143 MiB
+Dec 01 11:19:02 WonderWoman ollama[5302]: load_backend: loaded CUDA backend from /usr/local/lib/ollama/cuda_v13/libggml-cuda.so
+Dec 01 11:19:02 WonderWoman ollama[5302]: cmn  common_param: common_params_print_info: build 1 (39febd2ad) with GNU 13.3.1 for Linux x86_64
+Dec 01 11:19:02 WonderWoman ollama[5302]: cmn  common_param: common_params_print_info: verbosity = 4 (adjust with the `-lv N` CLI arg)
+Dec 01 11:19:02 WonderWoman ollama[5302]: cmn  common_param: device_info:
+Dec 01 11:19:02 WonderWoman ollama[5302]: cmn  common_param:   - CPU     : 11th Gen Intel(R) Core(TM) i7-11850H @ 2.50GHz (15825 MiB, 15825 MiB free)
+Dec 01 11:19:02 WonderWoman ollama[5302]: cmn  common_param:   - CUDA0   : NVIDIA RTX A3000 Laptop GPU (6143 MiB, 5107 MiB free)
+Dec 01 11:19:02 WonderWoman ollama[5302]: cmn  common_param: system_info: n_threads = 8 (n_threads_batch = 8) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | LLAMAFILE = 1 | REPACK = 1 | CUDA : ARCHS = 750,800,860,870,890,900,1000,1030,1100,1200,1210 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 |
+Dec 01 11:19:02 WonderWoman ollama[5302]: srv  init_listene: The UI is disabled
+Dec 01 11:19:02 WonderWoman ollama[5302]: srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+Dec 01 11:19:02 WonderWoman ollama[5302]: srv          init: using 15 threads for HTTP server
+Dec 01 11:19:02 WonderWoman ollama[5302]: srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+Dec 01 11:19:02 WonderWoman ollama[5302]: srv    load_model: loading model '/usr/share/ollama/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f'
+Dec 01 11:19:02 WonderWoman ollama[5302]: srv    load_model: local path '/usr/share/ollama/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f'
+Dec 01 11:19:02 WonderWoman ollama[5302]: cmn  common_fit_a: fitting params to device memory ...
+Dec 01 11:19:02 WonderWoman ollama[5302]: cmn  common_fit_a: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+Dec 01 11:19:02 WonderWoman ollama[5302]: common_params_fit_impl: getting device memory data for initial parameters:
+Dec 01 11:19:03 WonderWoman ollama[5302]: time=2026-12-01T11:19:03.102+01:00 level=INFO source=llama_server.go:1406 msg="waiting for llama-server to become available" status="llm server loading model"
+Dec 01 11:19:03 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:03 | 200 |  26.07µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:03 WonderWoman ollama[5302]: common_memory_breakdown_print: | memory breakdown [MiB]           | total   free    self   model   context   compute    unaccounted |
+Dec 01 11:19:03 WonderWoman ollama[5302]: common_memory_breakdown_print: |   - CUDA0 (RTX A3000 Laptop GPU) |  6143 = 5107 + (2763 =  2375 +     306 +      81) +       -1726 |
+Dec 01 11:19:03 WonderWoman ollama[5302]: common_memory_breakdown_print: |   - Host                         |                  328 =   304 +       0 +      24                |
+Dec 01 11:19:03 WonderWoman ollama[5302]: common_params_fit_impl: projected to use 2763 MiB of device memory vs. 5107 MiB of free device memory
+Dec 01 11:19:03 WonderWoman ollama[5302]: common_params_fit_impl: will leave 2343 >= 1024 MiB of free device memory, no changes needed
+Dec 01 11:19:03 WonderWoman ollama[5302]: common_fit_params: successfully fit params to free device memory
+Dec 01 11:19:03 WonderWoman ollama[5302]: common_fit_params: fitting params to free memory took 0.32 seconds
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: loaded meta data with 33 key-value pairs and 398 tensors from /usr/share/ollama/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f (version GGUF V3 (latest))
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv   0:                       general.architecture str              = qwen3
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv   1:                           general.basename str              = Qwen3
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv   2:                          general.file_type u32              = 15
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv   3:                           general.finetune str              = Thinking
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv   4:                            general.license str              = apache-2.0
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv   5:                       general.license.link str              = https://huggingface.co/Qwen/Qwen3-4B-...
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv   6:                               general.name str              = Qwen3 4B Thinking 2507
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv   7:                    general.parameter_count u64              = 4022468096
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv   8:               general.quantization_version u32              = 2
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv   9:                         general.size_label str              = 4B
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  10:                               general.tags arr[str,1]       = ["text-generation"]
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  11:                               general.type str              = model
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  12:                            general.version str              = 2507
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  13:                 qwen3.attention.head_count u32              = 32
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  14:              qwen3.attention.head_count_kv u32              = 8
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  15:                 qwen3.attention.key_length u32              = 128
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  16:     qwen3.attention.layer_norm_rms_epsilon f32              = 0.000001
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  17:               qwen3.attention.value_length u32              = 128
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  18:                          qwen3.block_count u32              = 36
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  19:                       qwen3.context_length u32              = 262144
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  20:                     qwen3.embedding_length u32              = 2560
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  21:                  qwen3.feed_forward_length u32              = 9728
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  22:                       qwen3.rope.freq_base f32              = 5000000.000000
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  23:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  24:               tokenizer.ggml.add_bos_token bool             = false
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  25:                tokenizer.ggml.bos_token_id u32              = 151643
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  26:                tokenizer.ggml.eos_token_id u32              = 151645
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  27:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  28:                       tokenizer.ggml.model str              = gpt2
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  29:            tokenizer.ggml.padding_token_id u32              = 151643
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  30:                         tokenizer.ggml.pre str              = qwen2
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  31:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - kv  32:                      tokenizer.ggml.tokens arr[str,151936]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - type  f32:  145 tensors
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - type q4_K:  216 tensors
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_model_loader: - type q6_K:   37 tensors
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: file format = GGUF V3 (latest)
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: file type   = Q4_K - Medium
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: file size   = 2.32 GiB (4.95 BPW)
+Dec 01 11:19:03 WonderWoman ollama[5302]: llama_prepare_model_devices: using device CUDA0 (NVIDIA RTX A3000 Laptop GPU) (0000:01:00.0) - 5107 MiB free
+Dec 01 11:19:03 WonderWoman ollama[5302]: load: 0 unused tokens
+Dec 01 11:19:03 WonderWoman ollama[5302]: load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+Dec 01 11:19:03 WonderWoman ollama[5302]: load: printing all EOG tokens:
+Dec 01 11:19:03 WonderWoman ollama[5302]: load:   - 128247 ('</s>')
+Dec 01 11:19:03 WonderWoman ollama[5302]: load:   - 151643 ('<|endoftext|>')
+Dec 01 11:19:03 WonderWoman ollama[5302]: load:   - 151645 ('<|im_end|>')
+Dec 01 11:19:03 WonderWoman ollama[5302]: load:   - 151662 ('<|fim_pad|>')
+Dec 01 11:19:03 WonderWoman ollama[5302]: load:   - 151663 ('<|repo_name|>')
+Dec 01 11:19:03 WonderWoman ollama[5302]: load:   - 151664 ('<|file_sep|>')
+Dec 01 11:19:03 WonderWoman ollama[5302]: load: special tokens cache size = 27
+Dec 01 11:19:03 WonderWoman ollama[5302]: load: token to piece cache size = 0.9311 MB
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: arch                  = qwen3
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: vocab_only            = 0
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: no_alloc              = 0
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_ctx_train           = 262144
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_embd_inp            = 2560
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_embd                = 2560
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_embd_out            = 2560
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_layer               = 36
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_layer_all           = 36
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_head                = 32
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_head_kv             = 8
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_rot                 = 128
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_swa                 = 0
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: is_swa_any            = 0
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: non_causal_type       = 0
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_embd_head_k         = 128
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_embd_head_v         = 128
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_gqa                 = 4
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_embd_k_gqa          = 1024
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_embd_v_gqa          = 1024
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: f_norm_eps            = 0.0e+00
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: f_norm_rms_eps        = 1.0e-06
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: f_clamp_kqv           = 0.0e+00
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: f_max_alibi_bias      = 0.0e+00
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: f_logit_scale         = 0.0e+00
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: f_attn_scale          = 0.0e+00
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: f_attn_value_scale    = 0.0000
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_ff                  = 9728
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_expert              = 0
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_expert_used         = 0
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_expert_groups       = 0
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_group_used          = 0
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: causal attn           = 1
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: pooling type          = -1
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: rope type             = 2
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: rope scaling          = linear
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: freq_base_train       = 5000000.0
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: freq_scale_train      = 1
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_ctx_orig_yarn       = 262144
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: rope_yarn_log_mul     = 0.0000
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: rope_finetuned        = unknown
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: model type            = 4B
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: model params          = 4.02 B
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: general.name          = Qwen3 4B Thinking 2507
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: vocab type            = BPE
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_vocab               = 151936
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: n_merges              = 151387
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: BOS token             = 151643 '<|endoftext|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: EOS token             = 151645 '<|im_end|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: EOT token             = 151645 '<|im_end|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: PAD token             = 151643 '<|endoftext|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: LF token              = 198 'Ċ'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: FIM PRE token         = 151659 '<|fim_prefix|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: FIM SUF token         = 151661 '<|fim_suffix|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: FIM MID token         = 151660 '<|fim_middle|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: FIM PAD token         = 151662 '<|fim_pad|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: FIM REP token         = 151663 '<|repo_name|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: FIM SEP token         = 151664 '<|file_sep|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: EOG token             = 128247 '</s>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: EOG token             = 151643 '<|endoftext|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: EOG token             = 151645 '<|im_end|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: EOG token             = 151662 '<|fim_pad|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: EOG token             = 151663 '<|repo_name|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: EOG token             = 151664 '<|file_sep|>'
+Dec 01 11:19:03 WonderWoman ollama[5302]: print_info: max token length      = 256
+Dec 01 11:19:03 WonderWoman ollama[5302]: load_tensors: loading model tensors, this can take a while... (load_mode = mmap)
+Dec 01 11:19:03 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:03 | 200 | 27.734µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:04 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:04 | 200 | 21.598µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:04 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:04 | 200 | 36.109µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:05 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:05 | 200 | 21.412µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:05 WonderWoman ollama[5302]: load_tensors: offloading output layer to GPU
+Dec 01 11:19:05 WonderWoman ollama[5302]: load_tensors: offloading 35 repeating layers to GPU
+Dec 01 11:19:05 WonderWoman ollama[5302]: load_tensors: offloaded 37/37 layers to GPU
+Dec 01 11:19:05 WonderWoman ollama[5302]: load_tensors:   CPU_Mapped model buffer size =   304.28 MiB
+Dec 01 11:19:05 WonderWoman ollama[5302]: load_tensors:        CUDA0 model buffer size =  2375.91 MiB
+Dec 01 11:19:05 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:05 | 200 | 30.347µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:06 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:06 | 200 | 24.599µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:06 WonderWoman ollama[5302]: cmn  common_init_: added </s> logit bias = -inf
+Dec 01 11:19:06 WonderWoman ollama[5302]: cmn  common_init_: added <|endoftext|> logit bias = -inf
+Dec 01 11:19:06 WonderWoman ollama[5302]: cmn  common_init_: added <|im_end|> logit bias = -inf
+Dec 01 11:19:06 WonderWoman ollama[5302]: cmn  common_init_: added <|fim_pad|> logit bias = -inf
+Dec 01 11:19:06 WonderWoman ollama[5302]: cmn  common_init_: added <|repo_name|> logit bias = -inf
+Dec 01 11:19:06 WonderWoman ollama[5302]: cmn  common_init_: added <|file_sep|> logit bias = -inf
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_init_from_model: enabling flash_attn since it is required for quantized V cache
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: constructing llama_context
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: n_seq_max             = 1
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: n_ctx                 = 4096
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: n_ctx_seq             = 4096
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: n_batch               = 512
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: n_ubatch              = 512
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: causal_attn           = 1
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: flash_attn            = enabled
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: kv_unified            = false
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: freq_base             = 5000000.0
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: freq_scale            = 1
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: n_rs_seq              = 0
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: n_outputs_max         = 1
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: n_outputs_max_per_seq = 1
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context: n_ctx_seq (4096) < n_ctx_train (262144) -- the full capacity of the model will not be utilized
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_context:  CUDA_Host  output buffer size =     0.58 MiB
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_kv_cache:      CUDA0 KV buffer size =   306.00 MiB
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_kv_cache: size =  306.00 MiB (  4096 cells,  36 layers,  1/1 seqs), K (q8_0):  153.00 MiB, V (q8_0):  153.00 MiB
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_kv_cache: n_rot_k = 128, n_embd_head_k_all = 128
+Dec 01 11:19:06 WonderWoman ollama[5302]: llama_kv_cache: n_rot_v = 64, n_embd_head_k_all = 128
+Dec 01 11:19:06 WonderWoman ollama[5302]: sched_reserve: reserving ...
+Dec 01 11:19:06 WonderWoman ollama[5302]: resolve_fused_ops: resolving fused DeepSeek V4 HC support:
+Dec 01 11:19:06 WonderWoman ollama[5302]: resolve_fused_ops: fused DeepSeek V4 HC pre enabled
+Dec 01 11:19:06 WonderWoman ollama[5302]: resolve_fused_ops: fused DeepSeek V4 HC comb enabled
+Dec 01 11:19:06 WonderWoman ollama[5302]: resolve_fused_ops: fused DeepSeek V4 HC post enabled
+Dec 01 11:19:06 WonderWoman ollama[5302]: sched_reserve:      CUDA0 compute buffer size =    81.09 MiB
+Dec 01 11:19:06 WonderWoman ollama[5302]: sched_reserve:  CUDA_Host compute buffer size =    24.10 MiB
+Dec 01 11:19:06 WonderWoman ollama[5302]: sched_reserve: graph: nodes = 1701, splits = 2, input objects = 4, input tensors = 11
+Dec 01 11:19:06 WonderWoman ollama[5302]: sched_reserve: reserve took 42.21 ms, sched copies = 1
+Dec 01 11:19:06 WonderWoman ollama[5302]: cmn          init: llama threadpool init, n_threads = 8
+Dec 01 11:19:06 WonderWoman ollama[5302]: cmn  common_init_: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+Dec 01 11:19:06 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:06 | 200 | 62.675µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:07 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:07 | 200 |  28.07µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:07 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:07 | 200 | 38.196µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:08 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:08 | 200 | 64.776µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:08 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:08 | 200 | 24.535µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:09 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:09 | 200 | 59.715µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:09 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:09 | 200 | 48.335µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:10 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:10 | 200 | 67.287µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:10 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:10 | 200 | 23.288µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:11 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:11 | 200 | 50.574µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:11 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:11 | 200 | 36.883µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:12 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:12 | 200 | 30.838µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:12 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:12 | 200 | 33.399µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:13 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:13 | 200 | 35.782µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:13 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:13 | 200 | 23.268µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:14 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:14 | 200 | 64.523µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:14 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:14 | 200 | 30.666µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:15 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:15 | 200 | 35.936µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:15 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:15 | 200 | 161.107µs |       127.0.0.1 | HEAD     "/"
+Dec 01 11:19:15 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:15 | 200 | 19.465µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:15 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:15 | 200 | 37.726µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:16 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:16 | 200 | 45.665µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:16 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:16 | 200 | 31.794µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:17 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:17 | 200 | 29.986µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:17 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:17 | 200 | 26.675µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:18 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:18 | 200 | 38.492µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:18 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:18 | 200 | 35.838µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:19 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:19 | 200 | 39.801µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:19 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:19 | 200 |  29.93µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:20 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:20 | 200 | 26.672µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:20 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:20 | 200 | 61.739µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:21 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:21 | 200 | 34.045µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:21 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:21 | 200 | 56.651µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:22 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:22 | 200 |  32.22µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:22 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:22 | 200 | 36.642µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:23 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:23 | 200 | 23.939µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:23 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:23 | 200 | 32.871µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:24 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:24 | 200 | 24.195µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:24 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:24 | 200 | 22.486µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:25 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:25 | 200 | 35.138µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:25 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:25 | 200 | 36.361µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:26 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:26 | 200 | 31.266µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:26 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:26 | 200 | 39.387µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:27 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:27 | 200 |  26.56µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:27 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:27 | 200 | 37.099µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:28 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:28 | 200 | 53.914µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:28 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:28 | 200 | 42.851µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:29 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:29 | 200 | 39.636µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:29 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:29 | 200 | 45.302µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:30 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:30 | 200 | 47.093µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:30 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:30 | 200 | 26.739µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:31 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:31 | 200 | 36.596µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:31 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:31 | 200 | 48.306µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:32 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:32 | 200 | 37.939µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:32 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:32 | 200 | 65.637µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:33 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:33 | 200 | 23.707µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:33 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:33 | 200 | 34.992µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:34 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:34 | 200 | 56.582µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:34 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:34 | 200 | 58.072µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:35 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:35 | 200 | 56.145µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:35 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:35 | 200 | 32.233µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:36 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:36 | 200 | 57.929µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:36 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:36 | 200 | 22.961µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:37 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:37 | 200 | 35.724µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:37 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:37 | 200 | 90.326µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:38 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:38 | 200 | 23.137µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:38 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:38 | 200 | 24.467µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:39 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:39 | 200 | 24.736µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:39 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:39 | 200 | 36.669µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:40 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:40 | 200 | 67.856µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:40 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:40 | 200 | 28.552µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:41 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:41 | 200 | 51.496µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:41 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:41 | 200 | 37.905µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:42 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:42 | 200 | 55.169µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:42 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:42 | 200 | 26.679µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:43 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:43 | 200 | 28.489µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:43 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:43 | 200 | 41.793µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:44 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:44 | 200 |  69.92µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:44 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:44 | 200 | 68.614µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:45 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:45 | 200 | 25.581µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:45 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:45 | 200 |   43.6µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:46 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:46 | 200 | 40.508µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:46 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:46 | 200 | 25.804µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:47 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:47 | 200 |  41.17µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:47 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:47 | 200 | 186.147µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:48 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:48 | 200 | 113.028µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:48 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:48 | 200 | 23.499µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:49 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:49 | 200 | 27.123µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:49 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:49 | 200 | 23.473µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:50 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:50 | 200 | 25.982µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:50 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:50 | 200 | 29.358µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv    load_model: initializing, n_slots = 1, n_ctx_slot = 4096, kv_unified = 'false'
+Dec 01 11:19:51 WonderWoman ollama[5302]: spec common_specu: no implementations specified for speculative decoding
+Dec 01 11:19:51 WonderWoman ollama[5302]: slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv    load_model: use `--cache-ram 0` to disable the prompt cache
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv          init: idle slots will be saved to prompt cache upon starting a new task
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv          init: init: chat template, example_format: '<|im_start|>system
+Dec 01 11:19:51 WonderWoman ollama[5302]: You are a helpful assistant<|im_end|>
+Dec 01 11:19:51 WonderWoman ollama[5302]: <|im_start|>user
+Dec 01 11:19:51 WonderWoman ollama[5302]: Hello<|im_end|>
+Dec 01 11:19:51 WonderWoman ollama[5302]: <|im_start|>assistant
+Dec 01 11:19:51 WonderWoman ollama[5302]: Hi there<|im_end|>
+Dec 01 11:19:51 WonderWoman ollama[5302]: <|im_start|>user
+Dec 01 11:19:51 WonderWoman ollama[5302]: How are you?<|im_end|>
+Dec 01 11:19:51 WonderWoman ollama[5302]: <|im_start|>assistant
+Dec 01 11:19:51 WonderWoman ollama[5302]: '
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv          init: init: chat template, thinking = 0
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv          init: preserve_reasoning kwarg: not supported by template
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv  server_run_i: model loaded
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv  server_on_li: listening on http://127.0.0.1:35321
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv  update_slots: all slots are idle
+Dec 01 11:19:51 WonderWoman ollama[5302]: time=2026-12-01T11:19:51.095+01:00 level=INFO source=llama_server.go:1418 msg="llama-server started in 48.50 seconds"
+Dec 01 11:19:51 WonderWoman ollama[5302]: time=2026-12-01T11:19:51.095+01:00 level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/qwen3:4b selected=go_template renderer="" parser="" go_template="[completion tools thinking]" chat_template="[tools thinking completion]" harmony=null renderer_parser=null
+Dec 01 11:19:51 WonderWoman ollama[5302]: time=2026-12-01T11:19:51.095+01:00 level=INFO source=sched.go:782 msg="loaded runners" count=1
+Dec 01 11:19:51 WonderWoman ollama[5302]: time=2026-12-01T11:19:51.095+01:00 level=INFO source=llama_server.go:1351 msg="waiting for llama-server to start responding"
+Dec 01 11:19:51 WonderWoman ollama[5302]: time=2026-12-01T11:19:51.096+01:00 level=INFO source=llama_server.go:1418 msg="llama-server started in 48.50 seconds"
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv  server_strea: conv_id= (empty=1)
+Dec 01 11:19:51 WonderWoman ollama[5302]: slot get_availabl: id  0 | task -1 |  - skipping, slot is empty
+Dec 01 11:19:51 WonderWoman ollama[5302]: slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv  get_availabl: updating prompt cache
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv          load:  - looking for better prompt, base f_keep = -1.000, f_sim = 0.000
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 4096 tokens, 8589934592 est)
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv  get_availabl: prompt cache update took 0.01 ms
+Dec 01 11:19:51 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 01 11:19:51 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 01 11:19:51 WonderWoman ollama[5302]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 01 11:19:51 WonderWoman ollama[5302]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 01 11:19:51 WonderWoman ollama[5302]:         top_k = 20, top_p = 0.950, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.600
+Dec 01 11:19:51 WonderWoman ollama[5302]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 01 11:19:51 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+Dec 01 11:19:51 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 16771
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv    send_error: task id = 0, error: request (16771 tokens) exceeds the available context size (4096 tokens), try increasing it
+Dec 01 11:19:51 WonderWoman ollama[5302]: slot      release: id  0 | task 0 | stop processing: n_tokens = 0, truncated = 0
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv  update_slots: all slots are idle
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv          stop: cancel task, id_task = 0
+Dec 01 11:19:51 WonderWoman ollama[5302]: srv  update_slots: all slots are idle
+Dec 01 11:19:51 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:51 | 400 |    50.9s |       127.0.0.1 | POST     "/api/chat"
+Dec 01 11:19:51 WonderWoman ollama[5302]: time=2026-12-01T11:19:51.195+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_conversationId
+Dec 01 11:19:51 WonderWoman ollama[5302]: time=2026-12-01T11:19:51.195+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_capturingTokenCorrelationId
+Dec 01 11:19:51 WonderWoman ollama[5302]: time=2026-12-01T11:19:51.195+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_otelTraceContext
+Dec 01 11:19:51 WonderWoman ollama[5302]: time=2026-12-01T11:19:51.195+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_telemetryTurn
+Dec 01 11:19:51 WonderWoman ollama[5302]: time=2026-12-01T11:19:51.195+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_enableThinking
+Dec 01 11:19:51 WonderWoman ollama[5302]: time=2026-12-01T11:19:51.331+01:00 level=ERROR source=llama_server.go:1073 msg="llama-server terminated" error="signal: killed" exit=unknown
+Dec 01 11:19:51 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:51 | 200 |     68µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:51 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:51 | 200 | 44.174µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:52 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:52 | 200 | 26.016µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:52 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:52 | 200 | 54.175µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:53 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:53 | 200 | 32.482µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:53 WonderWoman ollama[5302]: time=2026-12-01T11:19:53.953+01:00 level=INFO source=server.go:107 msg="using llama-server for model" model=/usr/share/ollama/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f
+Dec 01 11:19:53 WonderWoman ollama[5302]: time=2026-12-01T11:19:53.953+01:00 level=INFO source=llama_server.go:467 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f --port 46473 --host 127.0.0.1 --no-webui --offline -c 21504 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --cache-type-k q8_0 --cache-type-v q8_0 --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
+Dec 01 11:19:53 WonderWoman ollama[5302]: time=2026-12-01T11:19:53.954+01:00 level=INFO source=sched.go:658 msg="system memory" total="15.5 GiB" free="11.5 GiB" free_swap="4.0 GiB"
+Dec 01 11:19:53 WonderWoman ollama[5302]: time=2026-12-01T11:19:53.954+01:00 level=INFO source=sched.go:665 msg="gpu memory" id=0 library=CUDA available="4.5 GiB" free="5.0 GiB" minimum="457.0 MiB" overhead="0 B"
+Dec 01 11:19:53 WonderWoman ollama[5302]: time=2026-12-01T11:19:53.954+01:00 level=INFO source=llama_server.go:1098 msg="loading model via llama-server" model=/usr/share/ollama/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f
+Dec 01 11:19:53 WonderWoman ollama[5302]: time=2026-12-01T11:19:53.954+01:00 level=INFO source=llama_server.go:1351 msg="waiting for llama-server to start responding"
+Dec 01 11:19:53 WonderWoman ollama[5302]: time=2026-12-01T11:19:53.955+01:00 level=INFO source=llama_server.go:1406 msg="waiting for llama-server to become available" status="llm server not responding"
+Dec 01 11:19:53 WonderWoman ollama[5302]: srv  llama_server: initializing ...
+Dec 01 11:19:53 WonderWoman ollama[5302]: load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-icelake.so
+Dec 01 11:19:53 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:53 | 200 | 33.432µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:54 WonderWoman ollama[5302]: ggml_cuda_init: found 1 CUDA devices (Total VRAM: 6143 MiB):
+Dec 01 11:19:54 WonderWoman ollama[5302]:   Device 0: NVIDIA RTX A3000 Laptop GPU, compute capability 8.6, VMM: yes, VRAM: 6143 MiB
+Dec 01 11:19:54 WonderWoman ollama[5302]: load_backend: loaded CUDA backend from /usr/local/lib/ollama/cuda_v13/libggml-cuda.so
+Dec 01 11:19:54 WonderWoman ollama[5302]: cmn  common_param: common_params_print_info: build 1 (39febd2ad) with GNU 13.3.1 for Linux x86_64
+Dec 01 11:19:54 WonderWoman ollama[5302]: cmn  common_param: common_params_print_info: verbosity = 4 (adjust with the `-lv N` CLI arg)
+Dec 01 11:19:54 WonderWoman ollama[5302]: cmn  common_param: device_info:
+Dec 01 11:19:54 WonderWoman ollama[5302]: cmn  common_param:   - CPU     : 11th Gen Intel(R) Core(TM) i7-11850H @ 2.50GHz (15825 MiB, 15825 MiB free)
+Dec 01 11:19:54 WonderWoman ollama[5302]: cmn  common_param:   - CUDA0   : NVIDIA RTX A3000 Laptop GPU (6143 MiB, 5107 MiB free)
+Dec 01 11:19:54 WonderWoman ollama[5302]: cmn  common_param: system_info: n_threads = 8 (n_threads_batch = 8) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | LLAMAFILE = 1 | REPACK = 1 | CUDA : ARCHS = 750,800,860,870,890,900,1000,1030,1100,1200,1210 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 |
+Dec 01 11:19:54 WonderWoman ollama[5302]: srv  init_listene: The UI is disabled
+Dec 01 11:19:54 WonderWoman ollama[5302]: srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+Dec 01 11:19:54 WonderWoman ollama[5302]: srv          init: using 15 threads for HTTP server
+Dec 01 11:19:54 WonderWoman ollama[5302]: srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+Dec 01 11:19:54 WonderWoman ollama[5302]: srv    load_model: loading model '/usr/share/ollama/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f'
+Dec 01 11:19:54 WonderWoman ollama[5302]: srv    load_model: local path '/usr/share/ollama/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f'
+Dec 01 11:19:54 WonderWoman ollama[5302]: cmn  common_fit_a: fitting params to device memory ...
+Dec 01 11:19:54 WonderWoman ollama[5302]: cmn  common_fit_a: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_params_fit_impl: getting device memory data for initial parameters:
+Dec 01 11:19:54 WonderWoman ollama[5302]: time=2026-12-01T11:19:54.459+01:00 level=INFO source=llama_server.go:1406 msg="waiting for llama-server to become available" status="llm server loading model"
+Dec 01 11:19:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:54 | 200 | 28.601µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_memory_breakdown_print: | memory breakdown [MiB]           | total   free    self   model   context   compute    unaccounted |
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_memory_breakdown_print: |   - CUDA0 (RTX A3000 Laptop GPU) |  6143 = 5107 + (4123 =  2375 +    1606 +     141) +       -3087 |
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_memory_breakdown_print: |   - Host                         |                  345 =   304 +       0 +      41                |
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_params_fit_impl: projected to use 4123 MiB of device memory vs. 5107 MiB of free device memory
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_params_fit_impl: cannot meet free memory target of 1024 MiB, need to reduce device memory by 40 MiB
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_params_fit_impl: context size set by user to 21504 -> no change
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_params_fit_impl: id=0, target=4083 MiB
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_memory_breakdown_print: | memory breakdown [MiB]           | total   free    self   model   context   compute    unaccounted |
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_memory_breakdown_print: |   - CUDA0 (RTX A3000 Laptop GPU) |  6143 = 5107 + ( 185 =     0 +       0 +     185) +         850 |
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_memory_breakdown_print: |   - Host                         |                 4023 =  2375 +    1606 +      41                |
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_params_fit_impl: memory for test allocation by device:
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_params_fit_impl: id=0, n_layer= 0, n_part= 0, overflow_type=4, mem=   185 MiB
+Dec 01 11:19:54 WonderWoman ollama[5302]: common_params_fit_impl: filling dense layers back-to-front:
+Dec 01 11:19:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:54 | 200 | 25.647µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_memory_breakdown_print: | memory breakdown [MiB]           | total   free    self   model   context   compute    unaccounted |
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_memory_breakdown_print: |   - CUDA0 (RTX A3000 Laptop GPU) |  6143 = 5107 + (4123 =  2375 +    1606 +     141) +       -3087 |
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_memory_breakdown_print: |   - Host                         |                  345 =   304 +       0 +      41                |
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_params_fit_impl: memory for test allocation by device:
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_params_fit_impl: id=0, n_layer=37, n_part= 0, overflow_type=4, mem=  4123 MiB
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_params_fit_impl: start filling device 0, delta=37
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_memory_breakdown_print: | memory breakdown [MiB]           | total   free    self   model   context   compute    unaccounted |
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_memory_breakdown_print: |   - CUDA0 (RTX A3000 Laptop GPU) |  6143 = 5107 + (4062 =  2314 +    1561 +     185) +       -3025 |
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_memory_breakdown_print: |   - Host                         |                  450 =   365 +      44 +      41                |
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_params_fit_impl: memory for test allocation by device:
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_params_fit_impl: id=0, n_layer=36, n_part= 0, overflow_type=4, mem=  4062 MiB
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_params_fit_impl: set ngl_per_device[0].n_layer=36
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_params_fit_impl:   - CUDA0 (NVIDIA RTX A3000 Laptop GPU): 36 layers,   4062 MiB used,   1044 MiB free
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_fit_params: successfully fit params to free device memory
+Dec 01 11:19:55 WonderWoman ollama[5302]: common_fit_params: fitting params to free memory took 1.10 seconds
+Dec 01 11:19:55 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:55 | 200 | 23.151µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: loaded meta data with 33 key-value pairs and 398 tensors from /usr/share/ollama/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f (version GGUF V3 (latest))
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv   0:                       general.architecture str              = qwen3
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv   1:                           general.basename str              = Qwen3
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv   2:                          general.file_type u32              = 15
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv   3:                           general.finetune str              = Thinking
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv   4:                            general.license str              = apache-2.0
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv   5:                       general.license.link str              = https://huggingface.co/Qwen/Qwen3-4B-...
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv   6:                               general.name str              = Qwen3 4B Thinking 2507
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv   7:                    general.parameter_count u64              = 4022468096
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv   8:               general.quantization_version u32              = 2
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv   9:                         general.size_label str              = 4B
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  10:                               general.tags arr[str,1]       = ["text-generation"]
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  11:                               general.type str              = model
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  12:                            general.version str              = 2507
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  13:                 qwen3.attention.head_count u32              = 32
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  14:              qwen3.attention.head_count_kv u32              = 8
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  15:                 qwen3.attention.key_length u32              = 128
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  16:     qwen3.attention.layer_norm_rms_epsilon f32              = 0.000001
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  17:               qwen3.attention.value_length u32              = 128
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  18:                          qwen3.block_count u32              = 36
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  19:                       qwen3.context_length u32              = 262144
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  20:                     qwen3.embedding_length u32              = 2560
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  21:                  qwen3.feed_forward_length u32              = 9728
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  22:                       qwen3.rope.freq_base f32              = 5000000.000000
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  23:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  24:               tokenizer.ggml.add_bos_token bool             = false
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  25:                tokenizer.ggml.bos_token_id u32              = 151643
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  26:                tokenizer.ggml.eos_token_id u32              = 151645
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  27:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  28:                       tokenizer.ggml.model str              = gpt2
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  29:            tokenizer.ggml.padding_token_id u32              = 151643
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  30:                         tokenizer.ggml.pre str              = qwen2
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  31:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - kv  32:                      tokenizer.ggml.tokens arr[str,151936]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - type  f32:  145 tensors
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - type q4_K:  216 tensors
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_model_loader: - type q6_K:   37 tensors
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: file format = GGUF V3 (latest)
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: file type   = Q4_K - Medium
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: file size   = 2.32 GiB (4.95 BPW)
+Dec 01 11:19:55 WonderWoman ollama[5302]: llama_prepare_model_devices: using device CUDA0 (NVIDIA RTX A3000 Laptop GPU) (0000:01:00.0) - 5107 MiB free
+Dec 01 11:19:55 WonderWoman ollama[5302]: load: 0 unused tokens
+Dec 01 11:19:55 WonderWoman ollama[5302]: load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+Dec 01 11:19:55 WonderWoman ollama[5302]: load: printing all EOG tokens:
+Dec 01 11:19:55 WonderWoman ollama[5302]: load:   - 128247 ('</s>')
+Dec 01 11:19:55 WonderWoman ollama[5302]: load:   - 151643 ('<|endoftext|>')
+Dec 01 11:19:55 WonderWoman ollama[5302]: load:   - 151645 ('<|im_end|>')
+Dec 01 11:19:55 WonderWoman ollama[5302]: load:   - 151662 ('<|fim_pad|>')
+Dec 01 11:19:55 WonderWoman ollama[5302]: load:   - 151663 ('<|repo_name|>')
+Dec 01 11:19:55 WonderWoman ollama[5302]: load:   - 151664 ('<|file_sep|>')
+Dec 01 11:19:55 WonderWoman ollama[5302]: load: special tokens cache size = 27
+Dec 01 11:19:55 WonderWoman ollama[5302]: load: token to piece cache size = 0.9311 MB
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: arch                  = qwen3
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: vocab_only            = 0
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: no_alloc              = 0
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_ctx_train           = 262144
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_embd_inp            = 2560
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_embd                = 2560
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_embd_out            = 2560
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_layer               = 36
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_layer_all           = 36
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_head                = 32
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_head_kv             = 8
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_rot                 = 128
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_swa                 = 0
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: is_swa_any            = 0
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: non_causal_type       = 0
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_embd_head_k         = 128
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_embd_head_v         = 128
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_gqa                 = 4
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_embd_k_gqa          = 1024
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_embd_v_gqa          = 1024
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: f_norm_eps            = 0.0e+00
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: f_norm_rms_eps        = 1.0e-06
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: f_clamp_kqv           = 0.0e+00
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: f_max_alibi_bias      = 0.0e+00
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: f_logit_scale         = 0.0e+00
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: f_attn_scale          = 0.0e+00
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: f_attn_value_scale    = 0.0000
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_ff                  = 9728
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_expert              = 0
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_expert_used         = 0
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_expert_groups       = 0
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_group_used          = 0
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: causal attn           = 1
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: pooling type          = -1
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: rope type             = 2
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: rope scaling          = linear
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: freq_base_train       = 5000000.0
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: freq_scale_train      = 1
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_ctx_orig_yarn       = 262144
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: rope_yarn_log_mul     = 0.0000
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: rope_finetuned        = unknown
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: model type            = 4B
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: model params          = 4.02 B
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: general.name          = Qwen3 4B Thinking 2507
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: vocab type            = BPE
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_vocab               = 151936
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: n_merges              = 151387
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: BOS token             = 151643 '<|endoftext|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: EOS token             = 151645 '<|im_end|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: EOT token             = 151645 '<|im_end|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: PAD token             = 151643 '<|endoftext|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: LF token              = 198 'Ċ'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: FIM PRE token         = 151659 '<|fim_prefix|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: FIM SUF token         = 151661 '<|fim_suffix|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: FIM MID token         = 151660 '<|fim_middle|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: FIM PAD token         = 151662 '<|fim_pad|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: FIM REP token         = 151663 '<|repo_name|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: FIM SEP token         = 151664 '<|file_sep|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: EOG token             = 128247 '</s>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: EOG token             = 151643 '<|endoftext|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: EOG token             = 151645 '<|im_end|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: EOG token             = 151662 '<|fim_pad|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: EOG token             = 151663 '<|repo_name|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: EOG token             = 151664 '<|file_sep|>'
+Dec 01 11:19:55 WonderWoman ollama[5302]: print_info: max token length      = 256
+Dec 01 11:19:55 WonderWoman ollama[5302]: load_tensors: loading model tensors, this can take a while... (load_mode = mmap)
+Dec 01 11:19:55 WonderWoman ollama[5302]: load_tensors: offloading output layer to GPU
+Dec 01 11:19:55 WonderWoman ollama[5302]: load_tensors: offloading 35 repeating layers to GPU
+Dec 01 11:19:55 WonderWoman ollama[5302]: load_tensors: offloaded 36/37 layers to GPU
+Dec 01 11:19:55 WonderWoman ollama[5302]: load_tensors:   CPU_Mapped model buffer size =    60.93 MiB
+Dec 01 11:19:55 WonderWoman ollama[5302]: load_tensors:   CPU_Mapped model buffer size =   304.28 MiB
+Dec 01 11:19:55 WonderWoman ollama[5302]: load_tensors:        CUDA0 model buffer size =  2314.98 MiB
+Dec 01 11:19:56 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:56 | 200 | 67.432µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:56 WonderWoman ollama[5302]: cmn  common_init_: added </s> logit bias = -inf
+Dec 01 11:19:56 WonderWoman ollama[5302]: cmn  common_init_: added <|endoftext|> logit bias = -inf
+Dec 01 11:19:56 WonderWoman ollama[5302]: cmn  common_init_: added <|im_end|> logit bias = -inf
+Dec 01 11:19:56 WonderWoman ollama[5302]: cmn  common_init_: added <|fim_pad|> logit bias = -inf
+Dec 01 11:19:56 WonderWoman ollama[5302]: cmn  common_init_: added <|repo_name|> logit bias = -inf
+Dec 01 11:19:56 WonderWoman ollama[5302]: cmn  common_init_: added <|file_sep|> logit bias = -inf
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_init_from_model: enabling flash_attn since it is required for quantized V cache
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: constructing llama_context
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: n_seq_max             = 1
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: n_ctx                 = 21504
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: n_ctx_seq             = 21504
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: n_batch               = 512
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: n_ubatch              = 512
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: causal_attn           = 1
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: flash_attn            = enabled
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: kv_unified            = false
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: freq_base             = 5000000.0
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: freq_scale            = 1
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: n_rs_seq              = 0
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: n_outputs_max         = 1
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: n_outputs_max_per_seq = 1
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context: n_ctx_seq (21504) < n_ctx_train (262144) -- the full capacity of the model will not be utilized
+Dec 01 11:19:56 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:56 | 200 | 114.321µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_context:  CUDA_Host  output buffer size =     0.58 MiB
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_kv_cache:        CPU KV buffer size =    44.62 MiB
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_kv_cache:      CUDA0 KV buffer size =  1561.88 MiB
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_kv_cache: size = 1606.50 MiB ( 21504 cells,  36 layers,  1/1 seqs), K (q8_0):  803.25 MiB, V (q8_0):  803.25 MiB
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_kv_cache: n_rot_k = 128, n_embd_head_k_all = 128
+Dec 01 11:19:56 WonderWoman ollama[5302]: llama_kv_cache: n_rot_v = 64, n_embd_head_k_all = 128
+Dec 01 11:19:56 WonderWoman ollama[5302]: sched_reserve: reserving ...
+Dec 01 11:19:56 WonderWoman ollama[5302]: resolve_fused_ops: resolving fused DeepSeek V4 HC support:
+Dec 01 11:19:56 WonderWoman ollama[5302]: resolve_fused_ops: fused DeepSeek V4 HC pre enabled
+Dec 01 11:19:56 WonderWoman ollama[5302]: resolve_fused_ops: fused DeepSeek V4 HC comb enabled
+Dec 01 11:19:56 WonderWoman ollama[5302]: resolve_fused_ops: fused DeepSeek V4 HC post enabled
+Dec 01 11:19:56 WonderWoman ollama[5302]: sched_reserve:      CUDA0 compute buffer size =   185.63 MiB
+Dec 01 11:19:56 WonderWoman ollama[5302]: sched_reserve:  CUDA_Host compute buffer size =    41.10 MiB
+Dec 01 11:19:56 WonderWoman ollama[5302]: sched_reserve: graph (pp bs=512, tg bs=1): nodes = 1701 / 1701, splits = 15 / 4, input objects = 4 / 4, input tensors = 11 / 11
+Dec 01 11:19:56 WonderWoman ollama[5302]: sched_reserve: reserve took 68.19 ms, sched copies = 1
+Dec 01 11:19:56 WonderWoman ollama[5302]: cmn          init: llama threadpool init, n_threads = 8
+Dec 01 11:19:56 WonderWoman ollama[5302]: cmn  common_init_: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+Dec 01 11:19:57 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:57 | 200 | 48.967µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv    load_model: initializing, n_slots = 1, n_ctx_slot = 21504, kv_unified = 'false'
+Dec 01 11:19:57 WonderWoman ollama[5302]: spec common_specu: no implementations specified for speculative decoding
+Dec 01 11:19:57 WonderWoman ollama[5302]: slot   load_model: id  0 | task -1 | new slot, n_ctx = 21504
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv    load_model: use `--cache-ram 0` to disable the prompt cache
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv          init: idle slots will be saved to prompt cache upon starting a new task
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv          init: init: chat template, example_format: '<|im_start|>system
+Dec 01 11:19:57 WonderWoman ollama[5302]: You are a helpful assistant<|im_end|>
+Dec 01 11:19:57 WonderWoman ollama[5302]: <|im_start|>user
+Dec 01 11:19:57 WonderWoman ollama[5302]: Hello<|im_end|>
+Dec 01 11:19:57 WonderWoman ollama[5302]: <|im_start|>assistant
+Dec 01 11:19:57 WonderWoman ollama[5302]: Hi there<|im_end|>
+Dec 01 11:19:57 WonderWoman ollama[5302]: <|im_start|>user
+Dec 01 11:19:57 WonderWoman ollama[5302]: How are you?<|im_end|>
+Dec 01 11:19:57 WonderWoman ollama[5302]: <|im_start|>assistant
+Dec 01 11:19:57 WonderWoman ollama[5302]: '
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv          init: init: chat template, thinking = 0
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv          init: preserve_reasoning kwarg: not supported by template
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv  server_run_i: model loaded
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv  server_on_li: listening on http://127.0.0.1:46473
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv  update_slots: all slots are idle
+Dec 01 11:19:57 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:57 | 200 | 26.347µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:57 WonderWoman ollama[5302]: time=2026-12-01T11:19:57.741+01:00 level=INFO source=llama_server.go:1418 msg="llama-server started in 3.79 seconds"
+Dec 01 11:19:57 WonderWoman ollama[5302]: time=2026-12-01T11:19:57.741+01:00 level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/qwen3:4b selected=go_template renderer="" parser="" go_template="[completion tools thinking]" chat_template="[tools thinking completion]" harmony=null renderer_parser=null
+Dec 01 11:19:57 WonderWoman ollama[5302]: time=2026-12-01T11:19:57.741+01:00 level=INFO source=sched.go:782 msg="loaded runners" count=1
+Dec 01 11:19:57 WonderWoman ollama[5302]: time=2026-12-01T11:19:57.741+01:00 level=INFO source=llama_server.go:1351 msg="waiting for llama-server to start responding"
+Dec 01 11:19:57 WonderWoman ollama[5302]: time=2026-12-01T11:19:57.742+01:00 level=INFO source=llama_server.go:1418 msg="llama-server started in 3.79 seconds"
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv  server_strea: conv_id= (empty=1)
+Dec 01 11:19:57 WonderWoman ollama[5302]: slot get_availabl: id  0 | task -1 |  - skipping, slot is empty
+Dec 01 11:19:57 WonderWoman ollama[5302]: slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv  get_availabl: updating prompt cache
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv          load:  - looking for better prompt, base f_keep = -1.000, f_sim = 0.000
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 21504 tokens, 8589934592 est)
+Dec 01 11:19:57 WonderWoman ollama[5302]: srv  get_availabl: prompt cache update took 0.02 ms
+Dec 01 11:19:57 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 01 11:19:57 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 01 11:19:57 WonderWoman ollama[5302]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 01 11:19:57 WonderWoman ollama[5302]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 01 11:19:57 WonderWoman ollama[5302]:         top_k = 20, top_p = 0.950, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.600
+Dec 01 11:19:57 WonderWoman ollama[5302]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 01 11:19:57 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+Dec 01 11:19:57 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 21504, n_keep = 4, task.n_tokens = 16771
+Dec 01 11:19:57 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+Dec 01 11:19:58 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:58 | 200 | 74.681µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:58 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:58 | 200 | 78.168µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:59 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:59 | 200 | 56.795µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:19:59 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:19:59 | 200 |  85.32µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:00 | 200 | 78.358µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:00 | 200 | 70.373µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:01 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:01 | 200 | 56.527µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:01 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:01 | 200 | 142.134µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:02 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:02 | 200 |  98.58µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:02 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:02 | 200 | 46.282µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:03 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:03 | 200 | 110.633µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:03 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:03 | 200 | 55.714µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:04 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:04 | 200 | 80.066µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:04 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:04 | 200 |  87.31µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:05 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:05 | 200 | 81.239µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:05 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:05 | 200 |  52.55µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:06 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:06 | 200 | 68.096µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:06 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:06 | 200 | 77.357µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:07 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:07 | 200 |  71.08µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:07 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:07 | 200 | 72.731µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:08 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:08 | 200 | 86.155µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:08 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:08 | 200 | 89.938µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:09 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:09 | 200 | 54.658µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:09 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:09 | 200 | 53.045µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:10 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:10 | 200 | 52.704µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:10 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:10 | 200 | 58.755µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:11 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:11 | 200 | 119.448µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:11 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:11 | 200 | 39.999µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:12 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:12 | 200 | 100.793µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:12 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:12 | 200 | 73.075µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:13 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:13 | 200 | 41.985µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:13 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:13 | 200 |  55.25µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:14 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:14 | 200 | 70.256µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:14 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:14 | 200 | 80.535µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:15 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:15 | 200 |  39.01µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:15 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:15 | 200 | 157.573µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:16 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:16 | 200 | 83.533µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:16 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:16 | 200 |  117.2µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:17 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:17 | 200 | 58.173µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:17 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:17 | 200 | 92.729µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:18 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:18 | 200 | 79.529µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:18 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:18 | 200 | 55.511µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:19 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:19 | 200 | 44.083µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:19 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:19 | 200 | 75.746µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:20 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:20 | 200 | 94.519µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:20 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:20 | 200 | 135.22µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:21 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:21 | 200 | 75.573µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:21 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:21 | 200 | 67.803µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:22 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:22 | 200 | 82.432µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:22 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:22 | 200 | 57.265µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:23 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:23 | 200 | 80.953µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:23 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:23 | 200 | 89.545µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:24 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:24 | 200 | 62.495µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:24 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:24 | 200 | 79.494µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:25 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:25 | 200 | 79.358µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:25 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:25 | 200 | 64.792µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:26 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:26 | 200 | 51.536µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:26 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:26 | 200 | 72.758µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:27 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:27 | 200 |  48.76µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:27 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:27 | 200 | 73.631µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:28 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:28 | 200 | 42.973µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:28 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:28 | 200 | 61.399µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:29 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:29 | 200 | 65.441µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:29 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:29 | 200 | 127.643µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:30 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:30 | 200 |  72.52µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:30 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:30 | 200 | 80.247µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:31 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:31 | 200 | 41.212µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:31 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:31 | 200 | 66.245µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:32 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:32 | 200 | 73.918µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:32 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:32 | 200 | 96.726µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:33 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:33 | 200 |  65.37µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:33 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:33 | 200 | 71.627µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:34 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:34 | 200 |  54.79µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:34 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =    512, progress = 0.03, t =  36.97 s / 13.85 tokens per second
+Dec 01 11:20:34 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 512, memory_seq_rm [512, end)
+Dec 01 11:20:34 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 1, n_diff = 0
+Dec 01 11:20:34 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:34 | 200 | 68.464µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:35 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:35 | 200 | 49.611µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:35 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   1024, progress = 0.06, t =  37.95 s / 26.98 tokens per second
+Dec 01 11:20:35 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 1024, memory_seq_rm [1024, end)
+Dec 01 11:20:35 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 2, n_diff = 0
+Dec 01 11:20:35 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:35 | 200 | 53.264µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:36 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:36 | 200 | 59.902µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:36 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   1536, progress = 0.09, t =  38.80 s / 39.58 tokens per second
+Dec 01 11:20:36 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 1536, memory_seq_rm [1536, end)
+Dec 01 11:20:36 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 3, n_diff = 0
+Dec 01 11:20:36 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:36 | 200 | 69.376µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:37 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:37 | 200 | 78.015µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:37 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   2048, progress = 0.12, t =  39.67 s / 51.63 tokens per second
+Dec 01 11:20:37 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 2048, memory_seq_rm [2048, end)
+Dec 01 11:20:37 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 4, n_diff = 0
+Dec 01 11:20:37 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:37 | 200 | 68.407µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:38 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:38 | 200 | 63.403µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:38 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   2560, progress = 0.15, t =  40.54 s / 63.15 tokens per second
+Dec 01 11:20:38 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 2560, memory_seq_rm [2560, end)
+Dec 01 11:20:38 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 5, n_diff = 0
+Dec 01 11:20:38 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:38 | 200 | 50.987µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:39 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   3072, progress = 0.18, t =  41.44 s / 74.14 tokens per second
+Dec 01 11:20:39 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 3072, memory_seq_rm [3072, end)
+Dec 01 11:20:39 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 6, n_diff = 0
+Dec 01 11:20:39 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:39 | 200 | 69.205µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:39 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:39 | 200 | 55.019µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:40 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   3584, progress = 0.21, t =  42.34 s / 84.65 tokens per second
+Dec 01 11:20:40 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 3584, memory_seq_rm [3584, end)
+Dec 01 11:20:40 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 7, n_diff = 0
+Dec 01 11:20:40 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:40 | 200 | 52.705µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:40 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:40 | 200 | 66.616µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:41 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   4096, progress = 0.24, t =  43.26 s / 94.68 tokens per second
+Dec 01 11:20:41 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 4096, memory_seq_rm [4096, end)
+Dec 01 11:20:41 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 8, n_diff = 0
+Dec 01 11:20:41 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:41 | 200 | 64.965µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:41 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:41 | 200 | 66.559µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:42 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   4608, progress = 0.27, t =  44.19 s / 104.28 tokens per second
+Dec 01 11:20:42 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 4608, memory_seq_rm [4608, end)
+Dec 01 11:20:42 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 9, n_diff = 0
+Dec 01 11:20:42 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:42 | 200 | 54.396µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:42 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:42 | 200 | 82.714µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:42 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   5120, progress = 0.31, t =  45.14 s / 113.42 tokens per second
+Dec 01 11:20:42 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 5120, memory_seq_rm [5120, end)
+Dec 01 11:20:42 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 10, n_diff = 0
+Dec 01 11:20:43 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:43 | 200 | 55.024µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:43 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:43 | 200 | 64.475µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:43 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   5632, progress = 0.34, t =  46.11 s / 122.14 tokens per second
+Dec 01 11:20:43 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 5632, memory_seq_rm [5632, end)
+Dec 01 11:20:43 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 11, n_diff = 0
+Dec 01 11:20:44 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:44 | 200 |  68.42µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:44 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:44 | 200 | 78.689µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:44 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   6144, progress = 0.37, t =  47.12 s / 130.40 tokens per second
+Dec 01 11:20:44 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 6144, memory_seq_rm [6144, end)
+Dec 01 11:20:44 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 12, n_diff = 0
+Dec 01 11:20:45 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:45 | 200 | 63.939µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:45 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:45 | 200 | 50.615µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:45 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   6656, progress = 0.40, t =  48.09 s / 138.41 tokens per second
+Dec 01 11:20:45 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 6656, memory_seq_rm [6656, end)
+Dec 01 11:20:45 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 13, n_diff = 0
+Dec 01 11:20:46 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:46 | 200 | 53.609µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:46 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:46 | 200 |   1.19ms |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:46 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   7168, progress = 0.43, t =  49.10 s / 145.99 tokens per second
+Dec 01 11:20:46 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 7168, memory_seq_rm [7168, end)
+Dec 01 11:20:46 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 14, n_diff = 0
+Dec 01 11:20:47 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:47 | 200 | 91.923µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:47 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:47 | 200 | 70.281µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:47 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   7680, progress = 0.46, t =  50.15 s / 153.14 tokens per second
+Dec 01 11:20:47 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 7680, memory_seq_rm [7680, end)
+Dec 01 11:20:47 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 15, n_diff = 0
+Dec 01 11:20:48 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:48 | 200 | 81.061µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:48 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:48 | 200 | 66.665µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:48 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   8192, progress = 0.49, t =  51.16 s / 160.14 tokens per second
+Dec 01 11:20:48 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 8192, memory_seq_rm [8192, end)
+Dec 01 11:20:48 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 16, n_diff = 0
+Dec 01 11:20:49 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:49 | 200 | 84.767µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:49 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   8704, progress = 0.52, t =  52.08 s / 167.12 tokens per second
+Dec 01 11:20:49 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 8704, memory_seq_rm [8704, end)
+Dec 01 11:20:49 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 17, n_diff = 0
+Dec 01 11:20:49 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:49 | 200 | 58.726µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:50 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:50 | 200 | 39.156µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:50 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   9216, progress = 0.55, t =  53.00 s / 173.87 tokens per second
+Dec 01 11:20:50 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 9216, memory_seq_rm [9216, end)
+Dec 01 11:20:50 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 18, n_diff = 0
+Dec 01 11:20:50 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:50 | 200 | 56.701µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:51 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:51 | 200 | 45.865µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:51 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   9728, progress = 0.58, t =  53.93 s / 180.37 tokens per second
+Dec 01 11:20:51 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 9728, memory_seq_rm [9728, end)
+Dec 01 11:20:51 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 19, n_diff = 0
+Dec 01 11:20:51 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:51 | 200 | 61.118µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:52 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:52 | 200 | 57.029µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:52 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  10240, progress = 0.61, t =  54.89 s / 186.54 tokens per second
+Dec 01 11:20:52 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 10240, memory_seq_rm [10240, end)
+Dec 01 11:20:52 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 20, n_diff = 0
+Dec 01 11:20:52 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:52 | 200 | 76.848µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:53 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:53 | 200 | 79.065µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:53 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  10752, progress = 0.64, t =  55.87 s / 192.45 tokens per second
+Dec 01 11:20:53 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 10752, memory_seq_rm [10752, end)
+Dec 01 11:20:53 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 21, n_diff = 0
+Dec 01 11:20:53 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:53 | 200 | 56.177µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:54 | 200 | 58.981µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:54 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  11264, progress = 0.67, t =  56.87 s / 198.06 tokens per second
+Dec 01 11:20:54 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 11264, memory_seq_rm [11264, end)
+Dec 01 11:20:54 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 22, n_diff = 0
+Dec 01 11:20:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:54 | 200 | 59.599µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:55 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:55 | 200 | 69.897µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:55 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  11776, progress = 0.70, t =  57.87 s / 203.48 tokens per second
+Dec 01 11:20:55 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 11776, memory_seq_rm [11776, end)
+Dec 01 11:20:55 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 23, n_diff = 0
+Dec 01 11:20:55 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:55 | 200 | 86.865µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:56 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:56 | 200 | 64.982µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:56 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  12288, progress = 0.73, t =  58.90 s / 208.63 tokens per second
+Dec 01 11:20:56 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 12288, memory_seq_rm [12288, end)
+Dec 01 11:20:56 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 24, n_diff = 0
+Dec 01 11:20:56 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:56 | 200 | 51.303µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:57 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:57 | 200 | 72.329µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:57 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  12800, progress = 0.76, t =  59.97 s / 213.43 tokens per second
+Dec 01 11:20:57 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 12800, memory_seq_rm [12800, end)
+Dec 01 11:20:57 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 25, n_diff = 0
+Dec 01 11:20:58 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:58 | 200 | 142.602µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:58 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:58 | 200 | 67.184µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:58 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  13312, progress = 0.79, t =  61.03 s / 218.13 tokens per second
+Dec 01 11:20:58 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 13312, memory_seq_rm [13312, end)
+Dec 01 11:20:58 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 26, n_diff = 0
+Dec 01 11:20:59 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:59 | 200 | 51.648µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:59 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:20:59 | 200 | 56.877µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:20:59 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  13824, progress = 0.82, t =  62.15 s / 222.43 tokens per second
+Dec 01 11:20:59 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 13824, memory_seq_rm [13824, end)
+Dec 01 11:20:59 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 27, n_diff = 0
+Dec 01 11:21:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:00 | 200 | 66.531µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:00 | 200 | 42.161µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:01 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:01 | 200 | 72.487µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:01 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  14336, progress = 0.85, t =  63.26 s / 226.63 tokens per second
+Dec 01 11:21:01 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 14336, memory_seq_rm [14336, end)
+Dec 01 11:21:01 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 28, n_diff = 0
+Dec 01 11:21:01 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:01 | 200 |  57.61µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:02 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:02 | 200 | 50.832µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:02 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  14848, progress = 0.89, t =  64.37 s / 230.65 tokens per second
+Dec 01 11:21:02 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 14848, memory_seq_rm [14848, end)
+Dec 01 11:21:02 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 29, n_diff = 0
+Dec 01 11:21:02 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:02 | 200 | 81.093µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:03 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:03 | 200 | 67.911µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:03 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  15360, progress = 0.92, t =  65.50 s / 234.52 tokens per second
+Dec 01 11:21:03 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 15360, memory_seq_rm [15360, end)
+Dec 01 11:21:03 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 30, n_diff = 0
+Dec 01 11:21:03 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:03 | 200 | 63.639µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:04 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:04 | 200 | 67.094µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:04 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  15872, progress = 0.95, t =  66.72 s / 237.90 tokens per second
+Dec 01 11:21:04 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 15872, memory_seq_rm [15872, end)
+Dec 01 11:21:04 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 31, n_diff = 0
+Dec 01 11:21:04 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:04 | 200 | 66.921µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:05 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:05 | 200 | 56.185µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:05 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:05 | 200 | 57.868µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:05 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  16384, progress = 0.98, t =  67.94 s / 241.16 tokens per second
+Dec 01 11:21:05 WonderWoman ollama[5302]: slot   operator(): id  0 | task 0 | cached n_tokens = 16384, memory_seq_rm [16384, end)
+Dec 01 11:21:05 WonderWoman ollama[5302]: slot init_sampler: id  0 | task 0 | init sampler, took 2.96 ms, tokens: text = 16771, total = 16771
+Dec 01 11:21:05 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1788 (changed = 0), splits = 15, n_same = 32, n_diff = 0
+Dec 01 11:21:06 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:06 | 200 | 78.045µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:06 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:06 | 200 |  58.28µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:07 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:07 | 200 | 67.516µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:07 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:07 | 200 | 68.216µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:08 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:08 | 200 | 59.711µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:08 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:21:08 | 200 | 133.339µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:21:34 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    100, tg =   3.82 t/s, tg_3s =   3.86 t/s
+Dec 01 11:21:37 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    119, tg =   4.07 t/s, tg_3s =   6.13 t/s
+Dec 01 11:21:38 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 33, n_diff = 0
+Dec 01 11:21:40 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    136, tg =   4.21 t/s, tg_3s =   5.60 t/s
+Dec 01 11:21:43 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    152, tg =   4.30 t/s, tg_3s =   5.24 t/s
+Dec 01 11:21:46 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    168, tg =   4.38 t/s, tg_3s =   5.27 t/s
+Dec 01 11:21:49 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    184, tg =   4.44 t/s, tg_3s =   5.21 t/s
+Dec 01 11:21:52 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    200, tg =   4.50 t/s, tg_3s =   5.28 t/s
+Dec 01 11:21:55 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    216, tg =   4.55 t/s, tg_3s =   5.33 t/s
+Dec 01 11:21:58 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    229, tg =   4.53 t/s, tg_3s =   4.19 t/s
+Dec 01 11:22:01 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    237, tg =   4.42 t/s, tg_3s =   2.64 t/s
+Dec 01 11:22:04 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    252, tg =   4.45 t/s, tg_3s =   4.96 t/s
+Dec 01 11:22:07 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    269, tg =   4.50 t/s, tg_3s =   5.36 t/s
+Dec 01 11:22:10 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    286, tg =   4.54 t/s, tg_3s =   5.40 t/s
+Dec 01 11:22:14 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    303, tg =   4.58 t/s, tg_3s =   5.36 t/s
+Dec 01 11:22:17 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    320, tg =   4.62 t/s, tg_3s =   5.39 t/s
+Dec 01 11:22:20 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    337, tg =   4.65 t/s, tg_3s =   5.36 t/s
+Dec 01 11:22:23 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    353, tg =   4.68 t/s, tg_3s =   5.31 t/s
+Dec 01 11:22:26 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    372, tg =   4.74 t/s, tg_3s =   6.22 t/s
+Dec 01 11:22:28 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 34, n_diff = 0
+Dec 01 11:22:29 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    391, tg =   4.80 t/s, tg_3s =   6.28 t/s
+Dec 01 11:22:32 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    409, tg =   4.84 t/s, tg_3s =   5.91 t/s
+Dec 01 11:22:35 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    425, tg =   4.85 t/s, tg_3s =   5.33 t/s
+Dec 01 11:22:38 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    441, tg =   4.87 t/s, tg_3s =   5.32 t/s
+Dec 01 11:22:41 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    457, tg =   4.88 t/s, tg_3s =   5.30 t/s
+Dec 01 11:22:44 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    473, tg =   4.90 t/s, tg_3s =   5.30 t/s
+Dec 01 11:22:47 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    489, tg =   4.91 t/s, tg_3s =   5.33 t/s
+Dec 01 11:22:50 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    505, tg =   4.92 t/s, tg_3s =   5.25 t/s
+Dec 01 11:22:53 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    522, tg =   4.93 t/s, tg_3s =   5.33 t/s
+Dec 01 11:22:56 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    539, tg =   4.94 t/s, tg_3s =   5.38 t/s
+Dec 01 11:23:00 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    556, tg =   4.96 t/s, tg_3s =   5.41 t/s
+Dec 01 11:23:03 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    573, tg =   4.97 t/s, tg_3s =   5.39 t/s
+Dec 01 11:23:06 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    589, tg =   4.98 t/s, tg_3s =   5.31 t/s
+Dec 01 11:23:09 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    605, tg =   4.99 t/s, tg_3s =   5.27 t/s
+Dec 01 11:23:12 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    621, tg =   4.99 t/s, tg_3s =   5.20 t/s
+Dec 01 11:23:15 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    637, tg =   5.00 t/s, tg_3s =   5.27 t/s
+Dec 01 11:23:15 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 35, n_diff = 0
+Dec 01 11:23:18 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    653, tg =   5.00 t/s, tg_3s =   5.25 t/s
+Dec 01 11:23:21 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    669, tg =   5.01 t/s, tg_3s =   5.29 t/s
+Dec 01 11:23:24 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    685, tg =   5.02 t/s, tg_3s =   5.26 t/s
+Dec 01 11:23:27 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    701, tg =   5.02 t/s, tg_3s =   5.29 t/s
+Dec 01 11:23:30 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    717, tg =   5.03 t/s, tg_3s =   5.30 t/s
+Dec 01 11:23:33 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    734, tg =   5.04 t/s, tg_3s =   5.50 t/s
+Dec 01 11:23:35 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:23:35 | 200 | 292.947µs |       127.0.0.1 | HEAD     "/"
+Dec 01 11:23:35 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:23:35 | 200 | 101.945µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:23:36 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    750, tg =   5.04 t/s, tg_3s =   5.25 t/s
+Dec 01 11:23:39 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    766, tg =   5.05 t/s, tg_3s =   5.31 t/s
+Dec 01 11:23:42 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    782, tg =   5.05 t/s, tg_3s =   5.30 t/s
+Dec 01 11:23:45 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    798, tg =   5.06 t/s, tg_3s =   5.32 t/s
+Dec 01 11:23:48 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    814, tg =   5.06 t/s, tg_3s =   5.31 t/s
+Dec 01 11:23:51 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    830, tg =   5.06 t/s, tg_3s =   5.20 t/s
+Dec 01 11:23:54 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    846, tg =   5.06 t/s, tg_3s =   5.08 t/s
+Dec 01 11:23:58 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    861, tg =   5.06 t/s, tg_3s =   4.69 t/s
+Dec 01 11:24:01 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    876, tg =   5.05 t/s, tg_3s =   4.73 t/s
+Dec 01 11:24:04 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    892, tg =   5.05 t/s, tg_3s =   5.24 t/s
+Dec 01 11:24:04 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 36, n_diff = 0
+Dec 01 11:24:07 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    908, tg =   5.06 t/s, tg_3s =   5.22 t/s
+Dec 01 11:24:10 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    924, tg =   5.06 t/s, tg_3s =   5.26 t/s
+Dec 01 11:24:13 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    940, tg =   5.06 t/s, tg_3s =   5.20 t/s
+Dec 01 11:24:16 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    956, tg =   5.07 t/s, tg_3s =   5.22 t/s
+Dec 01 11:24:19 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    973, tg =   5.07 t/s, tg_3s =   5.53 t/s
+Dec 01 11:24:22 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =    992, tg =   5.09 t/s, tg_3s =   6.19 t/s
+Dec 01 11:24:25 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1011, tg =   5.11 t/s, tg_3s =   6.11 t/s
+Dec 01 11:24:29 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1028, tg =   5.11 t/s, tg_3s =   5.43 t/s
+Dec 01 11:24:32 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1044, tg =   5.11 t/s, tg_3s =   5.26 t/s
+Dec 01 11:24:35 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1060, tg =   5.12 t/s, tg_3s =   5.28 t/s
+Dec 01 11:24:38 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1078, tg =   5.13 t/s, tg_3s =   5.76 t/s
+Dec 01 11:24:41 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1097, tg =   5.14 t/s, tg_3s =   6.07 t/s
+Dec 01 11:24:44 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1116, tg =   5.15 t/s, tg_3s =   6.15 t/s
+Dec 01 11:24:47 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1132, tg =   5.16 t/s, tg_3s =   5.28 t/s
+Dec 01 11:24:50 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1148, tg =   5.16 t/s, tg_3s =   5.23 t/s
+Dec 01 11:24:50 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 37, n_diff = 0
+Dec 01 11:24:53 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1164, tg =   5.16 t/s, tg_3s =   5.19 t/s
+Dec 01 11:24:56 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1180, tg =   5.16 t/s, tg_3s =   5.20 t/s
+Dec 01 11:24:59 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1196, tg =   5.16 t/s, tg_3s =   5.19 t/s
+Dec 01 11:25:02 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1212, tg =   5.16 t/s, tg_3s =   5.18 t/s
+Dec 01 11:25:06 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1229, tg =   5.16 t/s, tg_3s =   5.45 t/s
+Dec 01 11:25:09 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1247, tg =   5.17 t/s, tg_3s =   5.70 t/s
+Dec 01 11:25:12 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1265, tg =   5.18 t/s, tg_3s =   5.73 t/s
+Dec 01 11:25:15 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1281, tg =   5.18 t/s, tg_3s =   5.25 t/s
+Dec 01 11:25:18 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1297, tg =   5.18 t/s, tg_3s =   5.22 t/s
+Dec 01 11:25:21 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1315, tg =   5.19 t/s, tg_3s =   5.85 t/s
+Dec 01 11:25:24 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1334, tg =   5.20 t/s, tg_3s =   6.15 t/s
+Dec 01 11:25:27 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1353, tg =   5.21 t/s, tg_3s =   6.14 t/s
+Dec 01 11:25:30 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1372, tg =   5.22 t/s, tg_3s =   6.12 t/s
+Dec 01 11:25:33 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1391, tg =   5.23 t/s, tg_3s =   6.14 t/s
+Dec 01 11:25:36 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 38, n_diff = 0
+Dec 01 11:25:36 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1410, tg =   5.24 t/s, tg_3s =   6.15 t/s
+Dec 01 11:25:40 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1429, tg =   5.25 t/s, tg_3s =   6.15 t/s
+Dec 01 11:25:43 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1448, tg =   5.26 t/s, tg_3s =   6.13 t/s
+Dec 01 11:25:46 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1467, tg =   5.27 t/s, tg_3s =   6.11 t/s
+Dec 01 11:25:49 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1486, tg =   5.28 t/s, tg_3s =   6.08 t/s
+Dec 01 11:25:52 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1505, tg =   5.29 t/s, tg_3s =   6.10 t/s
+Dec 01 11:25:55 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1522, tg =   5.29 t/s, tg_3s =   5.35 t/s
+Dec 01 11:25:58 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1538, tg =   5.29 t/s, tg_3s =   5.22 t/s
+Dec 01 11:26:01 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1554, tg =   5.29 t/s, tg_3s =   5.18 t/s
+Dec 01 11:26:04 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1570, tg =   5.29 t/s, tg_3s =   5.23 t/s
+Dec 01 11:26:07 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1586, tg =   5.29 t/s, tg_3s =   5.21 t/s
+Dec 01 11:26:11 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1602, tg =   5.29 t/s, tg_3s =   5.21 t/s
+Dec 01 11:26:14 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1618, tg =   5.28 t/s, tg_3s =   5.21 t/s
+Dec 01 11:26:17 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1634, tg =   5.28 t/s, tg_3s =   5.19 t/s
+Dec 01 11:26:20 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1650, tg =   5.28 t/s, tg_3s =   5.18 t/s
+Dec 01 11:26:22 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 39, n_diff = 0
+Dec 01 11:26:23 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1666, tg =   5.28 t/s, tg_3s =   5.19 t/s
+Dec 01 11:26:26 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1682, tg =   5.28 t/s, tg_3s =   5.14 t/s
+Dec 01 11:26:29 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1698, tg =   5.28 t/s, tg_3s =   5.15 t/s
+Dec 01 11:26:32 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1714, tg =   5.28 t/s, tg_3s =   5.20 t/s
+Dec 01 11:26:35 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1730, tg =   5.28 t/s, tg_3s =   5.22 t/s
+Dec 01 11:26:38 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1746, tg =   5.28 t/s, tg_3s =   5.19 t/s
+Dec 01 11:26:41 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1762, tg =   5.28 t/s, tg_3s =   5.21 t/s
+Dec 01 11:26:44 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1778, tg =   5.28 t/s, tg_3s =   5.24 t/s
+Dec 01 11:26:48 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1794, tg =   5.28 t/s, tg_3s =   5.18 t/s
+Dec 01 11:26:51 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1810, tg =   5.27 t/s, tg_3s =   5.12 t/s
+Dec 01 11:26:54 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1826, tg =   5.27 t/s, tg_3s =   5.17 t/s
+Dec 01 11:26:57 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1842, tg =   5.27 t/s, tg_3s =   5.14 t/s
+Dec 01 11:27:00 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | n_gen =   1858, tg =   5.27 t/s, tg_3s =   5.18 t/s
+Dec 01 11:27:01 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 | prompt eval time =   70320.17 ms / 16771 tokens (    4.19 ms per token,   238.49 tokens per second)
+Dec 01 11:27:01 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 |        eval time =  353282.62 ms /  1863 tokens (  189.73 ms per token,     5.27 tokens per second)
+Dec 01 11:27:01 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 |       total time =  423602.79 ms / 18634 tokens
+Dec 01 11:27:01 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 |    graphs reused =       1855
+Dec 01 11:27:01 WonderWoman ollama[5302]: slot print_timing: id  0 | task 0 |   graph reallocs =         39    /     0        (same size) / (changed size)
+Dec 01 11:27:01 WonderWoman ollama[5302]: slot      release: id  0 | task 0 | stop processing: n_tokens = 18633, truncated = 0
+Dec 01 11:27:01 WonderWoman ollama[5302]: srv  update_slots: all slots are idle
+Dec 01 11:27:01 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:27:01 | 200 |    7m10s |       127.0.0.1 | POST     "/api/chat"
+Dec 01 11:27:02 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:27:02 | 200 | 89.747µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:27:02 WonderWoman ollama[5302]: time=2026-12-01T11:27:02.380+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_capturingTokenCorrelationId
+Dec 01 11:27:02 WonderWoman ollama[5302]: time=2026-12-01T11:27:02.380+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_otelTraceContext
+Dec 01 11:27:02 WonderWoman ollama[5302]: time=2026-12-01T11:27:02.380+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_telemetryTurn
+Dec 01 11:27:02 WonderWoman ollama[5302]: time=2026-12-01T11:27:02.380+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_enableThinking
+Dec 01 11:27:02 WonderWoman ollama[5302]: time=2026-12-01T11:27:02.380+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_conversationId
+Dec 01 11:27:02 WonderWoman ollama[5302]: srv  server_strea: conv_id= (empty=1)
+Dec 01 11:27:02 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:27:02 | 200 | 57.359µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:27:02 WonderWoman ollama[5302]: slot get_availabl: id  0 | task -1 |  - checking sim = 0.994 (16768/16871) > 0.100
+Dec 01 11:27:02 WonderWoman ollama[5302]: slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.994 (> 0.100 thold), f_keep = 0.900
+Dec 01 11:27:02 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 01 11:27:02 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 01 11:27:02 WonderWoman ollama[5302]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 01 11:27:02 WonderWoman ollama[5302]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 01 11:27:02 WonderWoman ollama[5302]:         top_k = 20, top_p = 0.950, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.600
+Dec 01 11:27:02 WonderWoman ollama[5302]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 01 11:27:02 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task 1896 | processing task, is_child = 0
+Dec 01 11:27:02 WonderWoman ollama[5302]: slot   operator(): id  0 | task 1896 | new prompt, n_ctx_slot = 21504, n_keep = 4, task.n_tokens = 16871
+Dec 01 11:27:02 WonderWoman ollama[5302]: slot   operator(): id  0 | task 1896 | cached n_tokens = 16768, memory_seq_rm [16768, end)
+Dec 01 11:27:02 WonderWoman ollama[5302]: slot init_sampler: id  0 | task 1896 | init sampler, took 2.94 ms, tokens: text = 16871, total = 16871
+Dec 01 11:27:02 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:27:02 | 200 | 61.152µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:27:02 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:27:02 | 200 | 90.509µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:27:02 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:27:02 | 200 | 59.024µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:27:03 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:27:03 | 200 | 57.851µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:27:06 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:27:06 | 200 | 57.629µs |       127.0.0.1 | HEAD     "/"
+Dec 01 11:27:06 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:27:06 | 200 | 78.464µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:27:07 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 40, n_diff = 0
+Dec 01 11:27:21 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    100, tg =   5.34 t/s, tg_3s =   5.40 t/s
+Dec 01 11:27:24 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    117, tg =   5.35 t/s, tg_3s =   5.38 t/s
+Dec 01 11:27:27 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    134, tg =   5.35 t/s, tg_3s =   5.37 t/s
+Dec 01 11:27:31 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    151, tg =   5.35 t/s, tg_3s =   5.36 t/s
+Dec 01 11:27:34 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    167, tg =   5.34 t/s, tg_3s =   5.21 t/s
+Dec 01 11:27:37 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    184, tg =   5.34 t/s, tg_3s =   5.35 t/s
+Dec 01 11:27:40 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    200, tg =   5.34 t/s, tg_3s =   5.33 t/s
+Dec 01 11:27:43 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    216, tg =   5.33 t/s, tg_3s =   5.29 t/s
+Dec 01 11:27:46 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    233, tg =   5.34 t/s, tg_3s =   5.34 t/s
+Dec 01 11:27:49 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    249, tg =   5.33 t/s, tg_3s =   5.27 t/s
+Dec 01 11:27:52 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    266, tg =   5.33 t/s, tg_3s =   5.39 t/s
+Dec 01 11:27:55 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    282, tg =   5.33 t/s, tg_3s =   5.28 t/s
+Dec 01 11:27:55 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 41, n_diff = 0
+Dec 01 11:27:58 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    298, tg =   5.33 t/s, tg_3s =   5.28 t/s
+Dec 01 11:28:01 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    315, tg =   5.33 t/s, tg_3s =   5.35 t/s
+Dec 01 11:28:05 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    332, tg =   5.34 t/s, tg_3s =   5.44 t/s
+Dec 01 11:28:08 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    351, tg =   5.37 t/s, tg_3s =   6.16 t/s
+Dec 01 11:28:11 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    370, tg =   5.41 t/s, tg_3s =   6.23 t/s
+Dec 01 11:28:14 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    389, tg =   5.45 t/s, tg_3s =   6.19 t/s
+Dec 01 11:28:17 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    408, tg =   5.48 t/s, tg_3s =   6.20 t/s
+Dec 01 11:28:20 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    427, tg =   5.51 t/s, tg_3s =   6.21 t/s
+Dec 01 11:28:23 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    445, tg =   5.51 t/s, tg_3s =   5.67 t/s
+Dec 01 11:28:26 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    461, tg =   5.50 t/s, tg_3s =   5.28 t/s
+Dec 01 11:28:29 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    478, tg =   5.51 t/s, tg_3s =   5.54 t/s
+Dec 01 11:28:32 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    496, tg =   5.51 t/s, tg_3s =   5.74 t/s
+Dec 01 11:28:35 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | n_gen =    514, tg =   5.53 t/s, tg_3s =   5.91 t/s
+Dec 01 11:28:38 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 | prompt eval time =     568.80 ms /   103 tokens (    5.52 ms per token,   181.08 tokens per second)
+Dec 01 11:28:38 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 |        eval time =   95765.32 ms /   531 tokens (  180.69 ms per token,     5.53 tokens per second)
+Dec 01 11:28:38 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 |       total time =   96334.12 ms /   634 tokens
+Dec 01 11:28:38 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 |    graphs reused =       2382
+Dec 01 11:28:38 WonderWoman ollama[5302]: slot print_timing: id  0 | task 1896 |   graph reallocs =         41    /     0        (same size) / (changed size)
+Dec 01 11:28:38 WonderWoman ollama[5302]: slot      release: id  0 | task 1896 | stop processing: n_tokens = 17401, truncated = 0
+Dec 01 11:28:38 WonderWoman ollama[5302]: srv  update_slots: all slots are idle
+Dec 01 11:28:38 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:28:38 | 200 |    1m30s |       127.0.0.1 | POST     "/api/chat"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 | 106.379µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:32:54 WonderWoman ollama[5302]: time=2026-12-01T11:32:54.705+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_capturingTokenCorrelationId
+Dec 01 11:32:54 WonderWoman ollama[5302]: time=2026-12-01T11:32:54.705+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_otelTraceContext
+Dec 01 11:32:54 WonderWoman ollama[5302]: time=2026-12-01T11:32:54.705+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_telemetryTurn
+Dec 01 11:32:54 WonderWoman ollama[5302]: time=2026-12-01T11:32:54.705+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_enableThinking
+Dec 01 11:32:54 WonderWoman ollama[5302]: time=2026-12-01T11:32:54.705+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_conversationId
+Dec 01 11:32:54 WonderWoman ollama[5302]: srv  server_strea: conv_id= (empty=1)
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 | 78.467µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 | 50.095µs |       127.0.0.1 | GET      "/api/version"
+Dec 01 11:32:54 WonderWoman ollama[5302]: slot get_availabl: id  0 | task -1 |  - checking sim = 0.979 (16869/17225) > 0.100
+Dec 01 11:32:54 WonderWoman ollama[5302]: slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.979 (> 0.100 thold), f_keep = 0.969
+Dec 01 11:32:54 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 01 11:32:54 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 01 11:32:54 WonderWoman ollama[5302]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 01 11:32:54 WonderWoman ollama[5302]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 01 11:32:54 WonderWoman ollama[5302]:         top_k = 20, top_p = 0.950, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.600
+Dec 01 11:32:54 WonderWoman ollama[5302]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 01 11:32:54 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task 2428 | processing task, is_child = 0
+Dec 01 11:32:54 WonderWoman ollama[5302]: slot   operator(): id  0 | task 2428 | new prompt, n_ctx_slot = 21504, n_keep = 4, task.n_tokens = 17225
+Dec 01 11:32:54 WonderWoman ollama[5302]: slot   operator(): id  0 | task 2428 | cached n_tokens = 16869, memory_seq_rm [16869, end)
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 | 126.111µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:32:54 WonderWoman ollama[5302]: slot init_sampler: id  0 | task 2428 | init sampler, took 3.54 ms, tokens: text = 17225, total = 17225
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |  34.73ms |       127.0.0.1 | GET      "/api/tags"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 | 60.616µs |       127.0.0.1 | GET      "/api/experimental/model-recommendations"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |   5.62ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |   4.46ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |   7.43ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |   6.09ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |   7.07ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |   7.04ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 | 29.663µs |       127.0.0.1 | GET      "/api/version"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |  10.24ms |       127.0.0.1 | GET      "/api/tags"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 | 79.127µs |       127.0.0.1 | GET      "/api/experimental/model-recommendations"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |   2.36ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |   2.54ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |   4.69ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 | 33.879µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |   6.21ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |   6.23ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:32:54 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:54 | 200 |   6.04ms |       127.0.0.1 | POST     "/api/show"
+Dec 01 11:32:55 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:55 | 200 | 162.877µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:32:55 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:55 | 200 | 64.542µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:32:56 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:56 | 200 | 61.038µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:32:56 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:32:56 | 200 | 75.021µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:33:14 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    100, tg =   5.30 t/s, tg_3s =   5.36 t/s
+Dec 01 11:33:17 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    116, tg =   5.30 t/s, tg_3s =   5.31 t/s
+Dec 01 11:33:20 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    132, tg =   5.30 t/s, tg_3s =   5.29 t/s
+Dec 01 11:33:23 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    150, tg =   5.36 t/s, tg_3s =   5.82 t/s
+Dec 01 11:33:26 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    169, tg =   5.43 t/s, tg_3s =   6.03 t/s
+Dec 01 11:33:29 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 42, n_diff = 0
+Dec 01 11:33:30 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    186, tg =   5.43 t/s, tg_3s =   5.48 t/s
+Dec 01 11:33:33 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    202, tg =   5.41 t/s, tg_3s =   5.20 t/s
+Dec 01 11:33:36 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    220, tg =   5.44 t/s, tg_3s =   5.79 t/s
+Dec 01 11:33:39 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    237, tg =   5.44 t/s, tg_3s =   5.38 t/s
+Dec 01 11:33:42 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    253, tg =   5.43 t/s, tg_3s =   5.32 t/s
+Dec 01 11:33:45 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    269, tg =   5.42 t/s, tg_3s =   5.28 t/s
+Dec 01 11:33:48 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    285, tg =   5.41 t/s, tg_3s =   5.29 t/s
+Dec 01 11:33:51 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    301, tg =   5.41 t/s, tg_3s =   5.31 t/s
+Dec 01 11:33:52 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:33:52 | 200 | 61.274µs |       127.0.0.1 | HEAD     "/"
+Dec 01 11:33:52 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:33:52 | 200 | 59.064µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:33:54 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    317, tg =   5.40 t/s, tg_3s =   5.25 t/s
+Dec 01 11:33:57 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    333, tg =   5.39 t/s, tg_3s =   5.25 t/s
+Dec 01 11:34:00 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    349, tg =   5.39 t/s, tg_3s =   5.26 t/s
+Dec 01 11:34:03 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    365, tg =   5.38 t/s, tg_3s =   5.28 t/s
+Dec 01 11:34:06 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    381, tg =   5.38 t/s, tg_3s =   5.29 t/s
+Dec 01 11:34:09 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    397, tg =   5.37 t/s, tg_3s =   5.29 t/s
+Dec 01 11:34:12 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    413, tg =   5.37 t/s, tg_3s =   5.29 t/s
+Dec 01 11:34:15 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    429, tg =   5.37 t/s, tg_3s =   5.27 t/s
+Dec 01 11:34:17 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 43, n_diff = 0
+Dec 01 11:34:18 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    445, tg =   5.36 t/s, tg_3s =   5.24 t/s
+Dec 01 11:34:21 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    461, tg =   5.36 t/s, tg_3s =   5.21 t/s
+Dec 01 11:34:24 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    477, tg =   5.35 t/s, tg_3s =   5.18 t/s
+Dec 01 11:34:27 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    495, tg =   5.37 t/s, tg_3s =   6.00 t/s
+Dec 01 11:34:31 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    514, tg =   5.40 t/s, tg_3s =   6.17 t/s
+Dec 01 11:34:34 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    532, tg =   5.42 t/s, tg_3s =   5.95 t/s
+Dec 01 11:34:37 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    548, tg =   5.41 t/s, tg_3s =   5.10 t/s
+Dec 01 11:34:40 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    564, tg =   5.40 t/s, tg_3s =   5.22 t/s
+Dec 01 11:34:43 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    580, tg =   5.39 t/s, tg_3s =   5.17 t/s
+Dec 01 11:34:46 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    596, tg =   5.39 t/s, tg_3s =   5.30 t/s
+Dec 01 11:34:49 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    612, tg =   5.39 t/s, tg_3s =   5.31 t/s
+Dec 01 11:34:52 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    628, tg =   5.38 t/s, tg_3s =   5.25 t/s
+Dec 01 11:34:55 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    644, tg =   5.38 t/s, tg_3s =   5.23 t/s
+Dec 01 11:34:58 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    660, tg =   5.38 t/s, tg_3s =   5.25 t/s
+Dec 01 11:35:01 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    676, tg =   5.37 t/s, tg_3s =   5.22 t/s
+Dec 01 11:35:04 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    692, tg =   5.37 t/s, tg_3s =   5.20 t/s
+Dec 01 11:35:05 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 44, n_diff = 0
+Dec 01 11:35:07 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    708, tg =   5.37 t/s, tg_3s =   5.21 t/s
+Dec 01 11:35:10 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    724, tg =   5.36 t/s, tg_3s =   5.20 t/s
+Dec 01 11:35:13 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    740, tg =   5.36 t/s, tg_3s =   5.20 t/s
+Dec 01 11:35:16 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    756, tg =   5.36 t/s, tg_3s =   5.27 t/s
+Dec 01 11:35:20 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    772, tg =   5.35 t/s, tg_3s =   5.27 t/s
+Dec 01 11:35:23 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    788, tg =   5.35 t/s, tg_3s =   5.24 t/s
+Dec 01 11:35:26 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    804, tg =   5.35 t/s, tg_3s =   5.23 t/s
+Dec 01 11:35:29 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    820, tg =   5.35 t/s, tg_3s =   5.26 t/s
+Dec 01 11:35:32 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    836, tg =   5.35 t/s, tg_3s =   5.22 t/s
+Dec 01 11:35:35 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    852, tg =   5.34 t/s, tg_3s =   5.18 t/s
+Dec 01 11:35:38 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    868, tg =   5.34 t/s, tg_3s =   5.22 t/s
+Dec 01 11:35:41 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    884, tg =   5.34 t/s, tg_3s =   5.18 t/s
+Dec 01 11:35:44 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    900, tg =   5.33 t/s, tg_3s =   5.16 t/s
+Dec 01 11:35:47 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    916, tg =   5.33 t/s, tg_3s =   5.18 t/s
+Dec 01 11:35:50 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    932, tg =   5.33 t/s, tg_3s =   5.20 t/s
+Dec 01 11:35:53 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    948, tg =   5.33 t/s, tg_3s =   5.22 t/s
+Dec 01 11:35:54 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 45, n_diff = 0
+Dec 01 11:35:56 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    964, tg =   5.32 t/s, tg_3s =   5.18 t/s
+Dec 01 11:35:59 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    980, tg =   5.32 t/s, tg_3s =   5.18 t/s
+Dec 01 11:36:03 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =    996, tg =   5.32 t/s, tg_3s =   5.14 t/s
+Dec 01 11:36:06 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =   1012, tg =   5.32 t/s, tg_3s =   5.20 t/s
+Dec 01 11:36:09 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =   1028, tg =   5.31 t/s, tg_3s =   5.18 t/s
+Dec 01 11:36:12 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =   1044, tg =   5.31 t/s, tg_3s =   5.23 t/s
+Dec 01 11:36:15 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =   1060, tg =   5.31 t/s, tg_3s =   5.22 t/s
+Dec 01 11:36:18 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | n_gen =   1076, tg =   5.31 t/s, tg_3s =   5.16 t/s
+Dec 01 11:36:19 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 | prompt eval time =    1231.13 ms /   356 tokens (    3.46 ms per token,   289.16 tokens per second)
+Dec 01 11:36:19 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 |        eval time =  203236.94 ms /  1080 tokens (  188.36 ms per token,     5.31 tokens per second)
+Dec 01 11:36:19 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 |       total time =  204468.08 ms /  1436 tokens
+Dec 01 11:36:19 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 |    graphs reused =       3456
+Dec 01 11:36:19 WonderWoman ollama[5302]: slot print_timing: id  0 | task 2428 |   graph reallocs =         45    /     0        (same size) / (changed size)
+Dec 01 11:36:19 WonderWoman ollama[5302]: slot      release: id  0 | task 2428 | stop processing: n_tokens = 18304, truncated = 0
+Dec 01 11:36:19 WonderWoman ollama[5302]: srv  update_slots: all slots are idle
+Dec 01 11:36:19 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:36:19 | 200 |    3m20s |       127.0.0.1 | POST     "/api/chat"
+Dec 01 11:36:47 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:36:47 | 200 | 87.766µs |       127.0.0.1 | HEAD     "/"
+Dec 01 11:36:47 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:36:47 | 200 | 61.729µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:37:41 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:37:41 | 200 | 779.267µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:37:41 WonderWoman ollama[5302]: time=2026-12-01T11:37:41.363+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_capturingTokenCorrelationId
+Dec 01 11:37:41 WonderWoman ollama[5302]: time=2026-12-01T11:37:41.363+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_otelTraceContext
+Dec 01 11:37:41 WonderWoman ollama[5302]: time=2026-12-01T11:37:41.363+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_telemetryTurn
+Dec 01 11:37:41 WonderWoman ollama[5302]: time=2026-12-01T11:37:41.363+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_enableThinking
+Dec 01 11:37:41 WonderWoman ollama[5302]: time=2026-12-01T11:37:41.363+01:00 level=WARN source=types.go:1131 msg="invalid option provided" option=_conversationId
+Dec 01 11:37:41 WonderWoman ollama[5302]: srv  server_strea: conv_id= (empty=1)
+Dec 01 11:37:41 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:37:41 | 200 | 98.893µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:37:41 WonderWoman ollama[5302]: slot get_availabl: id  0 | task -1 |  - checking sim = 0.996 (17222/17296) > 0.100
+Dec 01 11:37:41 WonderWoman ollama[5302]: slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.996 (> 0.100 thold), f_keep = 0.941
+Dec 01 11:37:41 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 01 11:37:41 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 01 11:37:41 WonderWoman ollama[5302]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 01 11:37:41 WonderWoman ollama[5302]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 01 11:37:41 WonderWoman ollama[5302]:         top_k = 20, top_p = 0.950, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.600
+Dec 01 11:37:41 WonderWoman ollama[5302]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 01 11:37:41 WonderWoman ollama[5302]: slot launch_slot_: id  0 | task 3509 | processing task, is_child = 0
+Dec 01 11:37:41 WonderWoman ollama[5302]: slot   operator(): id  0 | task 3509 | new prompt, n_ctx_slot = 21504, n_keep = 4, task.n_tokens = 17296
+Dec 01 11:37:41 WonderWoman ollama[5302]: slot   operator(): id  0 | task 3509 | cached n_tokens = 17222, memory_seq_rm [17222, end)
+Dec 01 11:37:41 WonderWoman ollama[5302]: slot init_sampler: id  0 | task 3509 | init sampler, took 2.00 ms, tokens: text = 17296, total = 17296
+Dec 01 11:37:41 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:37:41 | 200 | 120.344µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:37:41 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:37:41 | 200 | 64.757µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:37:41 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:37:41 | 200 | 57.905µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:37:42 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:37:42 | 200 | 98.941µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:37:42 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:37:42 | 200 | 81.902µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:38:01 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    100, tg =   5.26 t/s, tg_3s =   5.31 t/s
+Dec 01 11:38:03 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 46, n_diff = 0
+Dec 01 11:38:04 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    116, tg =   5.27 t/s, tg_3s =   5.30 t/s
+Dec 01 11:38:07 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    132, tg =   5.26 t/s, tg_3s =   5.25 t/s
+Dec 01 11:38:10 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    148, tg =   5.27 t/s, tg_3s =   5.30 t/s
+Dec 01 11:38:13 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    164, tg =   5.27 t/s, tg_3s =   5.31 t/s
+Dec 01 11:38:16 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    180, tg =   5.27 t/s, tg_3s =   5.25 t/s
+Dec 01 11:38:19 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    196, tg =   5.27 t/s, tg_3s =   5.26 t/s
+Dec 01 11:38:22 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    212, tg =   5.27 t/s, tg_3s =   5.32 t/s
+Dec 01 11:38:25 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    228, tg =   5.28 t/s, tg_3s =   5.32 t/s
+Dec 01 11:38:28 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    244, tg =   5.28 t/s, tg_3s =   5.29 t/s
+Dec 01 11:38:31 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    261, tg =   5.28 t/s, tg_3s =   5.36 t/s
+Dec 01 11:38:34 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    277, tg =   5.28 t/s, tg_3s =   5.30 t/s
+Dec 01 11:38:37 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    293, tg =   5.28 t/s, tg_3s =   5.28 t/s
+Dec 01 11:38:40 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    309, tg =   5.28 t/s, tg_3s =   5.26 t/s
+Dec 01 11:38:43 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    325, tg =   5.28 t/s, tg_3s =   5.27 t/s
+Dec 01 11:38:46 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    341, tg =   5.28 t/s, tg_3s =   5.28 t/s
+Dec 01 11:38:49 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    357, tg =   5.28 t/s, tg_3s =   5.27 t/s
+Dec 01 11:38:52 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 47, n_diff = 0
+Dec 01 11:38:52 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    373, tg =   5.28 t/s, tg_3s =   5.27 t/s
+Dec 01 11:38:56 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    389, tg =   5.28 t/s, tg_3s =   5.26 t/s
+Dec 01 11:38:59 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    405, tg =   5.28 t/s, tg_3s =   5.23 t/s
+Dec 01 11:39:02 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    421, tg =   5.28 t/s, tg_3s =   5.25 t/s
+Dec 01 11:39:05 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    437, tg =   5.28 t/s, tg_3s =   5.30 t/s
+Dec 01 11:39:08 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    453, tg =   5.28 t/s, tg_3s =   5.30 t/s
+Dec 01 11:39:11 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    469, tg =   5.28 t/s, tg_3s =   5.28 t/s
+Dec 01 11:39:14 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    485, tg =   5.28 t/s, tg_3s =   5.26 t/s
+Dec 01 11:39:17 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    501, tg =   5.28 t/s, tg_3s =   5.30 t/s
+Dec 01 11:39:20 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    517, tg =   5.28 t/s, tg_3s =   5.27 t/s
+Dec 01 11:39:23 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    533, tg =   5.28 t/s, tg_3s =   5.25 t/s
+Dec 01 11:39:26 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    549, tg =   5.28 t/s, tg_3s =   5.23 t/s
+Dec 01 11:39:29 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    565, tg =   5.27 t/s, tg_3s =   5.22 t/s
+Dec 01 11:39:32 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    581, tg =   5.27 t/s, tg_3s =   5.20 t/s
+Dec 01 11:39:35 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    597, tg =   5.27 t/s, tg_3s =   5.27 t/s
+Dec 01 11:39:38 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    613, tg =   5.27 t/s, tg_3s =   5.25 t/s
+Dec 01 11:39:40 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 48, n_diff = 0
+Dec 01 11:39:41 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    629, tg =   5.27 t/s, tg_3s =   5.27 t/s
+Dec 01 11:39:44 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    645, tg =   5.27 t/s, tg_3s =   5.25 t/s
+Dec 01 11:39:47 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    661, tg =   5.27 t/s, tg_3s =   5.20 t/s
+Dec 01 11:39:50 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    677, tg =   5.27 t/s, tg_3s =   5.22 t/s
+Dec 01 11:39:53 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    693, tg =   5.27 t/s, tg_3s =   5.24 t/s
+Dec 01 11:39:56 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    709, tg =   5.27 t/s, tg_3s =   5.22 t/s
+Dec 01 11:39:59 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    725, tg =   5.27 t/s, tg_3s =   5.28 t/s
+Dec 01 11:40:03 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    741, tg =   5.26 t/s, tg_3s =   5.17 t/s
+Dec 01 11:40:06 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    757, tg =   5.26 t/s, tg_3s =   5.18 t/s
+Dec 01 11:40:09 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    773, tg =   5.26 t/s, tg_3s =   5.23 t/s
+Dec 01 11:40:12 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    789, tg =   5.26 t/s, tg_3s =   5.21 t/s
+Dec 01 11:40:15 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    805, tg =   5.26 t/s, tg_3s =   5.24 t/s
+Dec 01 11:40:18 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    821, tg =   5.26 t/s, tg_3s =   5.20 t/s
+Dec 01 11:40:21 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    837, tg =   5.26 t/s, tg_3s =   5.19 t/s
+Dec 01 11:40:24 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    853, tg =   5.26 t/s, tg_3s =   5.16 t/s
+Dec 01 11:40:27 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    869, tg =   5.26 t/s, tg_3s =   5.25 t/s
+Dec 01 11:40:29 WonderWoman ollama[5302]: sched_graph_realloc: graph reallocation: nodes = 1760 (changed = 0), splits = 4, n_same = 49, n_diff = 0
+Dec 01 11:40:30 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    885, tg =   5.26 t/s, tg_3s =   5.20 t/s
+Dec 01 11:40:33 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    901, tg =   5.25 t/s, tg_3s =   5.20 t/s
+Dec 01 11:40:36 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    917, tg =   5.25 t/s, tg_3s =   5.21 t/s
+Dec 01 11:40:39 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    933, tg =   5.25 t/s, tg_3s =   5.25 t/s
+Dec 01 11:40:40 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:40:40 | 200 | 135.415µs |       127.0.0.1 | HEAD     "/"
+Dec 01 11:40:40 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:40:40 | 200 |  67.26µs |       127.0.0.1 | GET      "/api/ps"
+Dec 01 11:40:42 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    948, tg =   5.25 t/s, tg_3s =   4.93 t/s
+Dec 01 11:40:46 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    964, tg =   5.25 t/s, tg_3s =   5.14 t/s
+Dec 01 11:40:49 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    980, tg =   5.24 t/s, tg_3s =   5.16 t/s
+Dec 01 11:40:52 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =    996, tg =   5.24 t/s, tg_3s =   5.05 t/s
+Dec 01 11:40:55 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =   1012, tg =   5.24 t/s, tg_3s =   5.11 t/s
+Dec 01 11:40:58 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | n_gen =   1028, tg =   5.24 t/s, tg_3s =   5.18 t/s
+Dec 01 11:41:00 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 | prompt eval time =    1106.42 ms /    74 tokens (   14.95 ms per token,    66.88 tokens per second)
+Dec 01 11:41:00 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 |        eval time =  197802.38 ms /  1037 tokens (  190.93 ms per token,     5.24 tokens per second)
+Dec 01 11:41:00 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 |       total time =  198908.80 ms /  1111 tokens
+Dec 01 11:41:00 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 |    graphs reused =       4487
+Dec 01 11:41:00 WonderWoman ollama[5302]: slot print_timing: id  0 | task 3509 |   graph reallocs =         49    /     0        (same size) / (changed size)
+Dec 01 11:41:00 WonderWoman ollama[5302]: slot      release: id  0 | task 3509 | stop processing: n_tokens = 18332, truncated = 0
+Dec 01 11:41:00 WonderWoman ollama[5302]: srv  update_slots: all slots are idle
+Dec 01 11:41:00 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:41:00 | 200 |    3m10s |       127.0.0.1 | POST     "/api/chat"
+Dec 01 11:41:15 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:41:15 | 200 |  76.44µs |       127.0.0.1 | HEAD     "/"
+Dec 01 11:41:15 WonderWoman ollama[5302]: [GIN] 2026/12/01 - 11:41:15 | 200 | 100.118µs |       127.0.0.1 | GET      "/api/ps"
