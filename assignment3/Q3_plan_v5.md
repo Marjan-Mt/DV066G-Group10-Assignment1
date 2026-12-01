@@ -15,7 +15,7 @@ Koden och klassificeringens kvalitet bedöms **inte** – fokus är integratione
 
 | Roll | Modell | Varför |
 |---|---|---|
-| Kodagent i VS Code (AI4SE) | **Ej bestämd.** Kandidater: qwen3:4b (359d7dd4bcda), llama3.2:1b (baf6a787fdff) | qwen3:4b fick plats på GPU:n i terminalen men klarade inte Agent mode i VS Code (pilot 1). llama3.2:1b verkar ha gjort verktygsanrop hos Karim (ej verifierat). Väljs efter feasibility-testet nedan. |
+| Kodagent i VS Code (AI4SE) | **Ej bestämd.** Kandidater: qwen3:4b (359d7dd4bcda), llama3.2:1b (baf6a787fdff) | qwen3:4b fick plats på GPU:n i terminalen men klarade inte Agent mode i VS Code (pilot 1). llama3.2:1b gjorde inga verktygsanrop hos Karim heller (se skärmdumpar). Väljs efter feasibility-testet nedan. |
 | Klassificerare i programmet (SE4AI) | gemma3:1b | Fungerade som judge i A2, redan installerad. |
 
 Notera modellernas digest (`ollama list`).
@@ -48,18 +48,20 @@ Detaljer: `Q3_setup_pilot_report_yasaman.md`, skärmdumpar 01–18.
 
 Setup-hinder: VS Code måste köras i WSL, Ollama-tillägget måste installeras där, och harness måste vara **Local** (Copilot-harness ger "BYOK models aren't supported in remote Copilot sessions").
 
-### Karim (egen dator, flera modeller)
+### Karim (Windows, utan WSL, harness "Copilot", "Manual permissions")
 
-| Modell | Resultat (enligt Karims anteckningar) |
+Underlag: Karims skärmdumpar. `ollama list`: qwen2.5-coder:7b (dae161e27b0e), llama3.2:1b (baf6a787fdff), gemma3:1b (97558784bdc9) – samma digest som Yasamans för de två senare.
+
+| Modell / läge | Resultat |
 |---|---|
-| qwen2.5-coder:7b | Svarade med JSON-liknande text (t.ex. `{new chat:{response:{Validate}}}`) i stället för kod eller verktygsanrop. Hypotes: verktygsanrop skrivs som text som VS Code inte tolkar – ej verifierat. |
-| llama3.2:1b | Skrev kod (`main.py`), JSON i stället för CSV, klasserna specificerades inte. Vid fix-prompt: repetitionsloop (`save_tool_info` / `list_sessions` / `tool_info`). Bedömde felaktigt att felhantering saknades. Sökte efter `.copilot/session-state`. Karim godkände varje steg och har **inte kört** koden. |
+| qwen2.5-coder:7b, Plan och Interactive, 33K kontext | Skrev verktygsanrop som **vanlig text** i chatten i stället för att utföra dem: `create_and_run_task` (skapa venv i `...\Assignment 3`) och `rename_chat` (upprepat efter "go on"). Inga filer skapades. |
+| llama3.2:1b, Interactive, 131K kontext | Svar på ca 3 min, kod som **kodblock i chatten**. Även när Karim bad "can you add that to the main.py file?" kom bara kod i chatten – inget synligt filverktyg, ingen behörighetsfråga. Karim sparade koden i `main.py` själv. Koden importerar API:er som troligen inte finns (`ollama_client.OllamaClient`, `ollama.classify`, `ollama.tool_info`), skriver JSON till en `.csv`-fil, och modellens förklaring säger att felhantering saknas fast koden har `try/except`. |
+| llama3.2:1b, uppföljning | Genererad kod skulle skapa mappen och skriva `session_summary.csv` i `C:/Users/<user>/.copilot/session-state` – **utanför arbetsytan**. Koden innehåller också `rename_chat(..., automatic=True, silent=True)`. Hypotes (ej verifierad): modellen blandar ihop VS Code:s interna verktygsinstruktioner med användarens uppgift. Karim körde inte koden. |
+| llama3.2:1b, "ge mig hela filen" (14:48) | Repetitionsloop (`save_tool_info` / `list_sessions` / `tool_info`). |
 
-**Öppna frågor till Karim** (avgör om hans miljö blir huvudspåret):
-1. Agent mode med harness Local?
-2. Skapade agenten `main.py` själv, eller sparade Karim koden från chatten?
-3. Vilka behörighetsfrågor fick du, och för vad (t.ex. läsning av `.copilot/session-state`)?
-4. Finns skärmdumpar/loggar på verktygsanropen?
+**Slutsats:** ingen av två miljöer och tre modeller har hittills gett ett fungerande agentbeteende (filer skapade eller kommandon körda via verktyg).
+**Obs:** Karims första prompt skilde sig från den gemensamma (nämnde gemma3:1b och gav en `call_ollama_chat`-funktion); senare försök använde den gemensamma.
+**Integritet:** skärmdumparna visar Windows-användarnamn och sökväg – bestäm om de ska maskeras innan repot görs publikt.
 
 ### Marjan
 Inget underlag ännu – Yasaman följer upp.
@@ -71,7 +73,7 @@ Inget underlag ännu – Yasaman följer upp.
 | P0 | Kolla VS Code Output (Ollama / Chat) och `journalctl -u ollama` för pilot 1 |
 | P1 | `OLLAMA_FLASH_ATTENTION=1`, kör pilot 1 igen |
 | P1 | Därefter `OLLAMA_KV_CACHE_TYPE=q8_0`, kör pilot 1 igen |
-| P2 | Annan verktygskapabel modell (t.ex. llama3.2:1b) eller Karims miljö |
+| P2 | Annan verktygskapabel modell på Yasamans dator (Karims miljö gav inget agentbeteende) |
 
 Om ingen Agent-miljö fungerar: dokumentera misslyckandet och **fråga läraren innan** Ask mode används som ersättning.
 
