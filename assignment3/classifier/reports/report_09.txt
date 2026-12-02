@@ -1,0 +1,1 @@
+I added a list of unfinished tasks to the handoff and clicked Save. When my teammate opened the handoff, the list was empty.
