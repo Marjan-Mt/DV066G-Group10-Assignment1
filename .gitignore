@@ -2,3 +2,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+assignment3/logs/m1/*.json
+
+assignment3/logs/m1/*.jsonl
+assignment3/logs/m1/
