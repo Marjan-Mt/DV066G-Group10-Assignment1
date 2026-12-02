@@ -2,6 +2,7 @@
 
 - [Assignment 1: Local LLMs with Ollama](#assignment-1-local-llms-with-ollama)
 - [Assignment 2: Testing `ask_capital`](#assignment-2-testing-ask_capital)
+- [Assignment 3: AI coding agent in VS Code](#assignment-3-ai-coding-agent-in-vs-code)
 
 ## Assignment 1: Local LLMs with Ollama
 
@@ -290,3 +291,83 @@ Only if we print both the model's answer and the judge's verdict. When llama3.2:
 - Three runs are too few to say for sure that a model "knows" a capital.
 - A judge must be tested with both correct and wrong answers. A judge that always says NO passes every “reject” test.
 - Changing the models changed the results completely (all tests passed with qwen2.5:1.5b and llama3.2:latest). Test results only hold for the exact models that were tested, so model versions must be recorded.
+
+
+## Assignment 3: AI coding agent in VS Code
+
+## Purpose
+
+We tried to use a local LLM as a coding agent in VS Code (Ollama extension, Agent mode) to build a small Python project. The project should read bug reports from a folder, classify each one as a bug, a question or a feature request by calling an LLM through Ollama, and save a CSV summary in the same folder. We wrote the test reports and their correct labels ourselves before the main run, so that the agent's result could be checked against them.
+
+Our teacher confirmed that documented failed attempts are acceptable for Q3: "I'm grading your reflection, not the resulting code."
+
+## Shared setup
+
+- **Task prompt:** a shared prompt (Karim's first attempts used an earlier version), plus 7 constraints: do not install anything, ask before running terminal commands, do not modify existing files, do not delete files, do not change system or VS Code settings, stay in the test directory, stop and ask if something is missing.
+- **Classifier model:** gemma3:1b (called by the generated code through `LLMcalls.py`).
+- **Test data:** 13 reports, `report_01`–`report_13` (01–03 Yasaman, 04–08 Karim, 09–13 Marjan). Labels in [`assignment3/Q3_ground_truth.md`](assignment3/Q3_ground_truth.md): 5 bug, 3 question, 4 feature, 1 ambiguous (report_04, excluded from accuracy).
+
+## Folder structure
+
+| Folder / file | Content |
+|---|---|
+| `assignment3/Q3_group_findings.md` | Findings compared across all three members |
+| `assignment3/Q3_ground_truth.md` | Our labels for report_01–13, set before the main run |
+| `assignment3/classifier/` | `LLMcalls.py`, the agent's `classify_reports.py` (unmodified), `reports/` |
+| `assignment3/m1_main_run/` | Group main run M1, performed by Yasaman: transcript excerpt, Ollama log summary, screenshots 41–75 |
+| `assignment3/yasaman/` | Yasaman's report, agent log, pilot logs, screenshots 01–40 |
+| `assignment3/karim/` | Karim's log and screenshots |
+| `assignment3/marjan/` | Marjan's report and screenshots |
+
+## Attempts
+
+### Karim
+
+MSI Thin 15, 16 GB RAM, RTX 4050 6 GB, Windows. Models: qwen2.5-coder:7b, llama3.2:1b.
+
+| Model | What happened |
+|---|---|
+| qwen2.5-coder:7b | The output in the chat looked like JSON (tool calls printed as text instead of executed). The result was the same in 3 new chats. No files were created. |
+| llama3.2:1b | Answered with code that looked like Python, but did not read `LLMcalls.py`, used Ollama functions that do not exist, saved JSON instead of CSV, and did not include the three categories. It said the script had no error handling, although it did. When asked to add the code to `main.py`, it produced code for a different program: summaries of Copilot sessions and tools in `.copilot/session-state`, outside the project. When asked to confirm the code, it got stuck repeating `# Save tool info`, `# List sessions`, `# List tools` until stopped. It never found the `reports` folder or ran anything. |
+
+Karim's interpretation: the model seemed to forget the original prompt and treat each new prompt as a new application.
+
+Details: [`assignment3/karim/`](assignment3/karim/) (log and screenshots).
+
+### Marjan
+
+MacBook Air M1, 8 GB unified memory. Ollama 0.40.19, Ollama extension 0.0.14.
+
+| Model | What happened |
+|---|---|
+| qwen2.5:1.5b | The request was 32,805 tokens and exceeded the model's 32K context. VS Code reported that system messages and tool definitions alone exceeded the context budget. Disabling optional tools did not help. |
+| qwen3.5:4b | Recommended by VS Code, but the MLX runner failed with a Metal "Insufficient Memory" error. |
+| llama3.2:latest | Stayed in the processing state without creating `main.py`. In one attempt the whole Mac froze and had to be restarted. |
+| qwen3.5:0.8b | Reached tool calling, but the calls failed ("Edit File failed", a terminal call without the required command field). No file was created. |
+
+Outside the agent, qwen2.5:1.5b answered through `LLMcalls.py` and classified the same report as `bug` in one run and `feature` in the next (expected: bug).
+
+Details: [`assignment3/marjan/`](assignment3/marjan/) (report and screenshots).
+
+### Yasaman
+
+Windows 11 + WSL2 (Ubuntu), HP ZBook Fury, RTX A3000 6 GB. VS Code 1.148.0, Ollama 0.40.14, Ollama extension 0.0.14, "Local" harness, "Default permissions (sandboxed)". Agent model qwen3:4b.
+
+| Run | What happened |
+|---|---|
+| Pilot 1 (30 Nov) | Hello-world task. Agent mode sends ~17,000 tokens of IDE instructions per request, which overflowed the context. The model reloaded partly on CPU (~2 tok/s), and nothing visible happened in 12 min. |
+| Pilot 1b (1 Dec) | After `OLLAMA_KV_CACHE_TYPE=q8_0`: created a correct `hello.py`, then reported a successful run with output that very likely never happened (no `python`, no working sandbox). |
+| M1 – group main run, performed by Yasaman (2 Dec, 90 min) | Created `classifier/classify_reports.py`, which has a SyntaxError on line 27 from the start. The agent claimed "executed successfully… summary.csv generated" after a run with no output, which was proven false. It then saw the real error three times, made two repairs aimed at the wrong cause, and ran 3 commands and made 2 edits without asking. A silent context shift discarded 11,773 tokens during one repair turn. No `summary.csv` and no classification were produced. |
+
+Details: [`assignment3/yasaman/`](assignment3/yasaman/) (report, section 7c = M1; agent log; pilot logs; screenshots 01–40) and [`assignment3/m1_main_run/`](assignment3/m1_main_run/) (M1 transcript excerpt, Ollama log summary, screenshots 41–75). The agent's script is kept unmodified as evidence.
+
+## Result
+
+No member got a working classifier from the agent (3 computers: Windows, macOS, Windows + WSL; 7 different agent models), so accuracy against our labels could not be computed. The CSV summary that the task asks for therefore does not exist. We did not create one by hand or fix the code ourselves, because that would show our work rather than the agent's, and we make no claim about how well gemma3:1b classifies.
+
+## What we learned (short; details in `assignment3/Q3_group_findings.md`, full reflection in the Canvas answers)
+
+- **Agent claims are not evidence.** The agent twice reported success that had not happened. Every claim had to be checked with `ls`, `py_compile`, `git status` and the logs.
+- **Constraints in a prompt are not controls.** The agent followed "ask before running commands" twice, then stopped asking. The IDE showed Keep/Undo only after files were already changed.
+- **Small local models struggle with agent mode.** The IDE's own instructions take most of the context on a 6 GB GPU, which makes the agent slow and can silently cut the task out of the context.
+- **Setup and verification cost time.** Most of the time went to setup, waiting and checking, not to the code itself. That cost has to be part of any claim that AI makes development faster.

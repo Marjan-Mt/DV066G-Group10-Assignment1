@@ -1,8 +1,6 @@
-.venv/
-__pycache__/
+
 *.pyc
 .DS_Store
-assignment3/logs/m1/*.json
-
-assignment3/logs/m1/*.jsonl
-assignment3/logs/m1/
+.venv/
+__pycache__/
+assignment3/m1_main_run/logs/raw_local/
