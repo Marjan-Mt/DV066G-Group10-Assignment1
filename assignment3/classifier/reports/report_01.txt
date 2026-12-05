@@ -1,0 +1,1 @@
+When I click the login button, the application crashes instead of opening the dashboard. This happens every time, even when I enter the correct username and password.
